@@ -3,7 +3,7 @@
     <title>GitHub All Languages Weekly Trending</title>
     <link>https://github.com/jacl2010/git_trending</link>
     <description>Weekly Trending of All Languages in GitHub</description>
-    <pubDate>Tue, 01 Dec 2026 08:17:53 GMT</pubDate>
+    <pubDate>Tue, 01 Dec 2026 14:50:40 GMT</pubDate>
     <item>
       <title>backnotprop/plannotator</title>
       <link>https://github.com/backnotprop/plannotator</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/backnotprop/plannotator</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>15,949</stars>
-      <forks>1,410</forks>
+      <stars>16,004</stars>
+      <forks>1,413</forks>
       <addStars>1,258</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/google-labs-code/stitch-skills</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>15,002</stars>
-      <forks>1,793</forks>
+      <stars>15,128</stars>
+      <forks>1,811</forks>
       <addStars>2,555</addStars>
       <contributors>
         <contributor>
@@ -87,7 +87,7 @@
       <guid>https://github.com/GoogleChrome/modern-web-guidance-src</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>12,116</stars>
+      <stars>12,177</stars>
       <forks>798</forks>
       <addStars>1,547</addStars>
       <contributors>
@@ -120,8 +120,8 @@
       <guid>https://github.com/n8n-io/nod</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>5,759</stars>
-      <forks>835</forks>
+      <stars>5,855</stars>
+      <forks>845</forks>
       <addStars>2,264</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/alibaba/open-code-review</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>57,575</stars>
-      <forks>4,644</forks>
+      <stars>57,655</stars>
+      <forks>4,653</forks>
       <addStars>1,889</addStars>
       <contributors>
         <contributor>
@@ -196,8 +196,8 @@
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>78,478</stars>
-      <forks>7,078</forks>
+      <stars>78,681</stars>
+      <forks>7,109</forks>
       <addStars>4,887</addStars>
       <contributors>
         <contributor>
@@ -229,8 +229,8 @@
       <guid>https://github.com/ChromeDevTools/chrome-devtools-mcp</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>60,034</stars>
-      <forks>4,842</forks>
+      <stars>60,058</stars>
+      <forks>4,844</forks>
       <addStars>1,006</addStars>
       <contributors>
         <contributor>
@@ -262,8 +262,8 @@
       <guid>https://github.com/tradermonty/claude-trading-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>9,277</stars>
-      <forks>1,541</forks>
+      <stars>9,315</stars>
+      <forks>1,545</forks>
       <addStars>1,300</addStars>
       <contributors>
         <contributor>
@@ -295,8 +295,8 @@
       <guid>https://github.com/ag-ui-protocol/ag-ui</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>22,317</stars>
-      <forks>2,111</forks>
+      <stars>22,352</stars>
+      <forks>2,112</forks>
       <addStars>947</addStars>
       <contributors>
         <contributor>
@@ -333,8 +333,8 @@
       <guid>https://github.com/meta/astryx</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>34,183</stars>
-      <forks>2,664</forks>
+      <stars>34,262</stars>
+      <forks>2,667</forks>
       <addStars>1,655</addStars>
       <contributors>
         <contributor>
@@ -366,8 +366,8 @@
       <guid>https://github.com/pookjw/HermesEnabler</guid>
       <language>Objective-C</language>
       <languageColor>#438eff</languageColor>
-      <stars>2,713</stars>
-      <forks>215</forks>
+      <stars>2,717</stars>
+      <forks>216</forks>
       <addStars>259</addStars>
       <contributors>
         <contributor>
@@ -404,8 +404,8 @@
       <guid>https://github.com/we-promise/sure</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>18,640</stars>
-      <forks>1,591</forks>
+      <stars>18,674</stars>
+      <forks>1,595</forks>
       <addStars>1,105</addStars>
       <contributors>
         <contributor>
@@ -437,8 +437,8 @@
       <guid>https://github.com/obsidianmd/obsidian-skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>55,437</stars>
-      <forks>3,930</forks>
+      <stars>55,516</stars>
+      <forks>3,937</forks>
       <addStars>1,722</addStars>
       <contributors>
         <contributor>
@@ -475,8 +475,8 @@
       <guid>https://github.com/dream-num/univer</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>32,275</stars>
-      <forks>2,848</forks>
+      <stars>32,300</stars>
+      <forks>2,852</forks>
       <addStars>975</addStars>
       <contributors>
         <contributor>
@@ -513,8 +513,8 @@
       <guid>https://github.com/kajisho5/ffmpeg-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>13,163</stars>
-      <forks>1,047</forks>
+      <stars>13,275</stars>
+      <forks>1,056</forks>
       <addStars>2,904</addStars>
       <contributors>
         <contributor>
