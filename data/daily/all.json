@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Sat, 05 Dec 2026 00:34:33 GMT",
+  "pubDate": "Sat, 05 Dec 2026 06:32:15 GMT",
   "items": [
     {
       "title": "mattpocock/skills",
@@ -10,8 +10,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "339,527",
-      "forks": "28,697",
+      "stars": "339,769",
+      "forks": "28,747",
       "addStars": "694",
       "contributors": [
         {
@@ -37,8 +37,8 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "91,026",
-      "forks": "39,527",
+      "stars": "91,111",
+      "forks": "39,558",
       "addStars": "49",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,181",
-      "forks": "1,197",
+      "stars": "17,426",
+      "forks": "1,213",
       "addStars": "231",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,408",
-      "forks": "2,953",
+      "stars": "20,523",
+      "forks": "2,976",
       "addStars": "297",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
       "language": "",
       "languageColor": "",
-      "stars": "21,310",
-      "forks": "1,735",
+      "stars": "21,355",
+      "forks": "1,756",
       "addStars": "59",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,073",
-      "forks": "359",
+      "stars": "3,178",
+      "forks": "384",
       "addStars": "135",
       "contributors": [
         {
@@ -217,13 +217,45 @@
       ]
     },
     {
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "7,307",
+      "forks": "1,474",
+      "addStars": "28",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
+          "name": "PurpleCHOIms",
+          "url": "https://github.com/PurpleCHOIms"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
+          "name": "NetVar1337",
+          "url": "https://github.com/NetVar1337"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/654229?s=40&v=4",
+          "name": "ChazyTheBest",
+          "url": "https://github.com/ChazyTheBest"
+        }
+      ]
+    },
+    {
       "title": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "31,349",
-      "forks": "2,566",
+      "stars": "31,477",
+      "forks": "2,595",
       "addStars": "66",
       "contributors": [
         {
@@ -259,8 +291,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "21,648",
-      "forks": "2,623",
+      "stars": "21,718",
+      "forks": "2,652",
       "addStars": "279",
       "contributors": [
         {
@@ -296,8 +328,8 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "60,597",
-      "forks": "4,902",
+      "stars": "60,696",
+      "forks": "4,929",
       "addStars": "158",
       "contributors": [
         {
@@ -328,8 +360,8 @@
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "125,098",
-      "forks": "23,920",
+      "stars": "125,283",
+      "forks": "23,950",
       "addStars": "215",
       "contributors": [
         {
