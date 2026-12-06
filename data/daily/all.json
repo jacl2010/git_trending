@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Sat, 05 Dec 2026 23:46:19 GMT",
+  "pubDate": "Sun, 06 Dec 2026 06:19:00 GMT",
   "items": [
     {
       "title": "Infisical/infisical",
@@ -10,9 +10,9 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "31,945",
-      "forks": "2,722",
-      "addStars": "513",
+      "stars": "32,116",
+      "forks": "2,731",
+      "addStars": "499",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/62331820?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,471",
-      "forks": "2,356",
-      "addStars": "75",
+      "stars": "24,539",
+      "forks": "2,362",
+      "addStars": "81",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/64250138?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "81,192",
-      "forks": "7,673",
-      "addStars": "175",
+      "stars": "81,314",
+      "forks": "7,682",
+      "addStars": "181",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "340,454",
-      "forks": "28,890",
-      "addStars": "1,117",
+      "stars": "340,665",
+      "forks": "28,911",
+      "addStars": "1,125",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
@@ -138,9 +138,9 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "91,300",
-      "forks": "39,661",
-      "addStars": "309",
+      "stars": "91,363",
+      "forks": "39,667",
+      "addStars": "307",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/126646?s=40&v=4",
@@ -175,9 +175,9 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,966",
-      "forks": "6,021",
-      "addStars": "787",
+      "stars": "52,274",
+      "forks": "6,056",
+      "addStars": "804",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/86886444?s=40&v=4",
@@ -212,9 +212,9 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "137,621",
-      "forks": "26,674",
-      "addStars": "169",
+      "stars": "137,726",
+      "forks": "26,689",
+      "addStars": "173",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1991296?s=40&v=4",
@@ -249,9 +249,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "21,890",
-      "forks": "2,755",
-      "addStars": "276",
+      "stars": "21,961",
+      "forks": "2,764",
+      "addStars": "274",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
@@ -286,9 +286,9 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "18,185",
-      "forks": "1,337",
-      "addStars": "969",
+      "stars": "18,454",
+      "forks": "1,350",
+      "addStars": "964",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
@@ -323,9 +323,9 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "77,244",
-      "forks": "12,085",
-      "addStars": "388",
+      "stars": "77,478",
+      "forks": "12,107",
+      "addStars": "397",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20476625?s=40&v=4",
@@ -355,9 +355,9 @@
       "description": "A guide on how to use the Figma MCP server",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,388",
-      "forks": "303",
-      "addStars": "36",
+      "stars": "2,437",
+      "forks": "308",
+      "addStars": "14",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/111350777?s=40&v=4",
@@ -392,9 +392,9 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "60,967",
-      "forks": "5,040",
-      "addStars": "346",
+      "stars": "61,073",
+      "forks": "5,051",
+      "addStars": "345",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/399150?s=40&v=4",
@@ -424,9 +424,9 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
       "languageColor": "",
-      "stars": "134,761",
-      "forks": "14,825",
-      "addStars": "1,682",
+      "stars": "135,086",
+      "forks": "14,844",
+      "addStars": "1,600",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
@@ -461,9 +461,9 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,258",
-      "forks": "7,354",
-      "addStars": "156",
+      "stars": "3,329",
+      "forks": "7,366",
+      "addStars": "167",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61235555?s=40&v=4",
