@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Tue, 08 Dec 2026 05:57:14 GMT",
+  "pubDate": "Tue, 08 Dec 2026 10:09:08 GMT",
   "items": [
     {
       "title": "RinDig/icm-architect",
@@ -10,8 +10,8 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,192",
-      "forks": "867",
+      "stars": "9,492",
+      "forks": "889",
       "addStars": "1,293",
       "contributors": [
         {
@@ -37,8 +37,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "56,642",
-      "forks": "6,573",
+      "stars": "57,093",
+      "forks": "6,616",
       "addStars": "2,852",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "92,123",
-      "forks": "39,886",
+      "stars": "92,174",
+      "forks": "39,897",
       "addStars": "573",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "20,878",
-      "forks": "1,641",
+      "stars": "21,102",
+      "forks": "1,653",
       "addStars": "1,306",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,170",
-      "forks": "2,945",
+      "stars": "33,266",
+      "forks": "2,952",
       "addStars": "582",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,175",
-      "forks": "816",
+      "stars": "4,313",
+      "forks": "828",
       "addStars": "523",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "12,078",
-      "forks": "995",
+      "stars": "12,298",
+      "forks": "1,018",
       "addStars": "1,026",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "82,215",
-      "forks": "7,902",
+      "stars": "82,323",
+      "forks": "7,914",
       "addStars": "483",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,060",
-      "forks": "2,573",
+      "stars": "25,095",
+      "forks": "2,587",
       "addStars": "305",
       "contributors": [
         {
@@ -318,8 +318,8 @@
       "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
       "language": "",
       "languageColor": "",
-      "stars": "54,623",
-      "forks": "5,307",
+      "stars": "54,892",
+      "forks": "5,325",
       "addStars": "1,780",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,220",
-      "forks": "294",
+      "stars": "3,397",
+      "forks": "301",
       "addStars": "270",
       "contributors": [
         {
@@ -389,11 +389,11 @@
     {
       "title": "jackwener/OpenCLI",
       "url": "https://github.com/jackwener/OpenCLI",
-      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "32,357",
-      "forks": "3,237",
+      "stars": "32,498",
+      "forks": "3,244",
       "addStars": "124",
       "contributors": [
         {
@@ -429,8 +429,8 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "61,863",
-      "forks": "5,227",
+      "stars": "61,951",
+      "forks": "5,235",
       "addStars": "432",
       "contributors": [
         {
@@ -461,8 +461,8 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "198,284",
-      "forks": "13,903",
+      "stars": "198,372",
+      "forks": "13,907",
       "addStars": "219",
       "contributors": [
         {
@@ -498,8 +498,8 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "105,741",
-      "forks": "7,315",
+      "stars": "106,037",
+      "forks": "7,328",
       "addStars": "712",
       "contributors": [
         {
@@ -530,8 +530,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,699",
-      "forks": "1,761",
+      "stars": "8,844",
+      "forks": "1,782",
       "addStars": "684",
       "contributors": [
         {
