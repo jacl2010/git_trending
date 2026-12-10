@@ -2,16 +2,16 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Thu, 10 Dec 2026 13:29:27 GMT",
+  "pubDate": "Thu, 10 Dec 2026 22:15:08 GMT",
   "items": [
     {
       "title": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,218",
-      "forks": "1,986",
+      "stars": "21,648",
+      "forks": "2,033",
       "addStars": "845",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,807",
-      "forks": "1,308",
+      "stars": "16,326",
+      "forks": "1,376",
       "addStars": "1,750",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "35,682",
-      "forks": "2,448",
+      "stars": "35,822",
+      "forks": "2,451",
       "addStars": "438",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,250",
-      "forks": "425",
+      "stars": "1,325",
+      "forks": "454",
       "addStars": "4",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "269,919",
-      "forks": "61,634",
+      "stars": "270,180",
+      "forks": "61,698",
       "addStars": "376",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "69,141",
-      "forks": "8,320",
+      "stars": "69,605",
+      "forks": "8,436",
       "addStars": "2,236",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "10,571",
-      "forks": "959",
+      "stars": "10,899",
+      "forks": "1,002",
       "addStars": "1,193",
       "contributors": [
         {
@@ -239,8 +239,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,093",
-      "forks": "100",
+      "stars": "4,452",
+      "forks": "144",
       "addStars": "918",
       "contributors": [
         {
@@ -276,9 +276,9 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "92,027",
-      "forks": "14,412",
-      "addStars": "104",
+      "stars": "92,222",
+      "forks": "14,467",
+      "addStars": "357",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/996596?s=40&v=4",
@@ -308,8 +308,8 @@
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "2,816",
-      "forks": "354",
+      "stars": "2,959",
+      "forks": "389",
       "addStars": "200",
       "contributors": [
         {
@@ -345,8 +345,8 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "79,346",
-      "forks": "26,190",
+      "stars": "79,413",
+      "forks": "26,219",
       "addStars": "233",
       "contributors": [
         {
@@ -382,8 +382,8 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,895",
-      "forks": "993",
+      "stars": "7,255",
+      "forks": "1,043",
       "addStars": "1,094",
       "contributors": [
         {
