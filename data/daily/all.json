@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Sat, 12 Dec 2026 13:58:03 GMT",
+  "pubDate": "Sat, 12 Dec 2026 21:53:09 GMT",
   "items": [
     {
       "title": "mksglu/context-mode",
@@ -10,8 +10,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "37,462",
-      "forks": "2,518",
+      "stars": "37,828",
+      "forks": "2,757",
       "addStars": "1,273",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,736",
-      "forks": "341",
+      "stars": "5,941",
+      "forks": "576",
       "addStars": "648",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,585",
-      "forks": "2,310",
+      "stars": "23,852",
+      "forks": "2,529",
       "addStars": "926",
       "contributors": [
         {
@@ -116,9 +116,9 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "38,629",
-      "forks": "13,971",
-      "addStars": "1,501",
+      "stars": "39,060",
+      "forks": "14,308",
+      "addStars": "1,068",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/130491490?s=40&v=4",
@@ -153,8 +153,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,147",
-      "forks": "670",
+      "stars": "2,181",
+      "forks": "903",
       "addStars": "108",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "85,887",
-      "forks": "5,984",
+      "stars": "86,227",
+      "forks": "6,249",
       "addStars": "1,418",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "93,253",
-      "forks": "14,660",
+      "stars": "93,463",
+      "forks": "14,883",
       "addStars": "608",
       "contributors": [
         {
@@ -244,8 +244,8 @@
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,348",
-      "forks": "1,981",
+      "stars": "15,491",
+      "forks": "2,230",
       "addStars": "223",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "270,880",
-      "forks": "61,928",
+      "stars": "271,079",
+      "forks": "62,180",
       "addStars": "336",
       "contributors": [
         {
@@ -313,8 +313,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "210,038",
-      "forks": "12,332",
+      "stars": "210,489",
+      "forks": "12,595",
       "addStars": "1,110",
       "contributors": [
         {
@@ -350,8 +350,8 @@
       "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,160",
-      "forks": "314",
+      "stars": "6,260",
+      "forks": "506",
       "addStars": "293",
       "contributors": [
         {
@@ -382,8 +382,8 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,190",
-      "forks": "959",
+      "stars": "9,724",
+      "forks": "1,231",
       "addStars": "1,638",
       "contributors": [
         {
