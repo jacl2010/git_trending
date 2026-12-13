@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Sun, 13 Dec 2026 12:06:15 GMT",
+  "pubDate": "Sun, 13 Dec 2026 21:10:12 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,8 +10,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "18,680",
-      "forks": "1,560",
+      "stars": "18,947",
+      "forks": "1,593",
       "addStars": "8,325",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,817",
-      "forks": "1,012",
+      "stars": "11,951",
+      "forks": "1,018",
       "addStars": "6,557",
       "contributors": [
         {
@@ -66,11 +66,11 @@
     {
       "title": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,285",
-      "forks": "2,534",
+      "stars": "24,388",
+      "forks": "2,545",
       "addStars": "4,248",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "38,401",
-      "forks": "2,748",
+      "stars": "38,903",
+      "forks": "2,772",
       "addStars": "2,655",
       "contributors": [
         {
@@ -138,8 +138,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "6,596",
-      "forks": "1,120",
+      "stars": "6,747",
+      "forks": "1,140",
       "addStars": "3,362",
       "contributors": [
         {
@@ -175,8 +175,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,392",
-      "forks": "1,968",
+      "stars": "11,633",
+      "forks": "2,029",
       "addStars": "3,784",
       "contributors": [
         {
@@ -207,8 +207,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "23,277",
-      "forks": "1,640",
+      "stars": "23,371",
+      "forks": "1,644",
       "addStars": "5,302",
       "contributors": [
         {
@@ -244,8 +244,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "62,068",
-      "forks": "7,000",
+      "stars": "62,453",
+      "forks": "7,037",
       "addStars": "9,798",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "93,803",
-      "forks": "14,829",
+      "stars": "94,077",
+      "forks": "14,902",
       "addStars": "1,817",
       "contributors": [
         {
@@ -313,8 +313,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "178,725",
-      "forks": "11,531",
+      "stars": "179,462",
+      "forks": "11,581",
       "addStars": "19,818",
       "contributors": [
         {
@@ -350,8 +350,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,404",
-      "forks": "3,386",
+      "stars": "23,455",
+      "forks": "3,384",
       "addStars": "2,656",
       "contributors": [
         {
@@ -387,8 +387,8 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,327",
-      "forks": "1,144",
+      "stars": "8,491",
+      "forks": "1,159",
       "addStars": "3,177",
       "contributors": [
         {
@@ -419,8 +419,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,962",
-      "forks": "2,817",
+      "stars": "34,001",
+      "forks": "2,818",
       "addStars": "2,254",
       "contributors": [
         {
@@ -456,8 +456,8 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "83,762",
-      "forks": "7,920",
+      "stars": "83,834",
+      "forks": "7,930",
       "addStars": "2,659",
       "contributors": [
         {
@@ -488,8 +488,8 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,276",
-      "forks": "3,268",
+      "stars": "33,309",
+      "forks": "3,269",
       "addStars": "1,509",
       "contributors": [
         {
@@ -525,8 +525,8 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
       "languageColor": "",
-      "stars": "139,907",
-      "forks": "15,189",
+      "stars": "140,086",
+      "forks": "15,202",
       "addStars": "5,515",
       "contributors": [
         {
@@ -562,8 +562,8 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "72,253",
-      "forks": "9,045",
+      "stars": "72,526",
+      "forks": "9,093",
       "addStars": "7,402",
       "contributors": [
         {
@@ -599,8 +599,8 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,620",
-      "forks": "2,512",
+      "stars": "25,650",
+      "forks": "2,516",
       "addStars": "1,245",
       "contributors": [
         {
@@ -631,8 +631,8 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "109,288",
-      "forks": "7,540",
+      "stars": "109,577",
+      "forks": "7,568",
       "addStars": "5,224",
       "contributors": [
         {
