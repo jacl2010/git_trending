@@ -3,7 +3,7 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/jacl2010/git_trending</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Wed, 16 Dec 2026 20:33:32 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 23:43:44 GMT</pubDate>
     <item>
       <title>openai/plugins</title>
       <link>https://github.com/openai/plugins</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/openai/plugins</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>9,942</stars>
-      <forks>1,254</forks>
+      <stars>10,062</stars>
+      <forks>1,249</forks>
       <addStars>621</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/danieldaeschle/rusty-teams</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>2,505</stars>
-      <forks>287</forks>
+      <stars>2,594</stars>
+      <forks>282</forks>
       <addStars>830</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/heygen-com/hyperframes</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>108,360</stars>
-      <forks>10,203</forks>
+      <stars>108,513</stars>
+      <forks>10,139</forks>
       <addStars>2,126</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/shanraisshan/claude-code-best-practice</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>71,121</stars>
-      <forks>7,015</forks>
+      <stars>71,243</stars>
+      <forks>7,020</forks>
       <addStars>899</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/mattpocock/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>349,455</stars>
-      <forks>29,677</forks>
+      <stars>349,547</stars>
+      <forks>29,671</forks>
       <addStars>1,313</addStars>
       <contributors>
         <contributor>
@@ -186,8 +186,8 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>17,682</stars>
-      <forks>3,115</forks>
+      <stars>17,881</stars>
+      <forks>3,123</forks>
       <addStars>2,615</addStars>
       <contributors>
         <contributor>
@@ -219,8 +219,8 @@
       <guid>https://github.com/Zaneris/passenger</guid>
       <language>C#</language>
       <languageColor>#7355dd</languageColor>
-      <stars>1,827</stars>
-      <forks>133</forks>
+      <stars>1,880</stars>
+      <forks>136</forks>
       <addStars>521</addStars>
       <contributors>
         <contributor>
@@ -257,8 +257,8 @@
       <guid>https://github.com/horizon-rust/horizon</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>14,730</stars>
-      <forks>2,601</forks>
+      <stars>14,799</stars>
+      <forks>2,602</forks>
       <addStars>1,040</addStars>
       <contributors>
         <contributor>
@@ -295,8 +295,8 @@
       <guid>https://github.com/jamwithai/production-agentic-rag-course</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,839</stars>
-      <forks>2,346</forks>
+      <stars>10,880</stars>
+      <forks>2,352</forks>
       <addStars>170</addStars>
       <contributors>
         <contributor>
@@ -318,8 +318,8 @@
       <guid>https://github.com/vllm-project/vllm-ascend</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>3,337</stars>
-      <forks>3,054</forks>
+      <stars>3,356</stars>
+      <forks>3,055</forks>
       <addStars>6</addStars>
       <contributors>
         <contributor>
@@ -356,8 +356,8 @@
       <guid>https://github.com/aquasecurity/trivy</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>40,424</stars>
-      <forks>1,058</forks>
+      <stars>40,472</stars>
+      <forks>1,063</forks>
       <addStars>77</addStars>
       <contributors>
         <contributor>
@@ -389,8 +389,8 @@
       <guid>https://github.com/gofiber/fiber</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>40,626</stars>
-      <forks>2,294</forks>
+      <stars>40,663</stars>
+      <forks>2,297</forks>
       <addStars>124</addStars>
       <contributors>
         <contributor>
