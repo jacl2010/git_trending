@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Wed, 16 Dec 2026 11:15:41 GMT",
+  "pubDate": "Wed, 16 Dec 2026 16:55:50 GMT",
   "items": [
     {
       "title": "mksglu/context-mode",
@@ -10,8 +10,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,549",
-      "forks": "2,762",
+      "stars": "41,678",
+      "forks": "2,771",
       "addStars": "5,826",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "17,134",
-      "forks": "3,034",
+      "stars": "17,476",
+      "forks": "3,092",
       "addStars": "5,745",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "18,228",
-      "forks": "2,141",
+      "stars": "18,502",
+      "forks": "2,167",
       "addStars": "11,968",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,198",
-      "forks": "2,363",
+      "stars": "25,246",
+      "forks": "2,372",
       "addStars": "5,036",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,647",
-      "forks": "439",
+      "stars": "3,666",
+      "forks": "442",
       "addStars": "1,218",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "20,854",
-      "forks": "1,725",
+      "stars": "21,011",
+      "forks": "1,736",
       "addStars": "7,804",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "95,122",
-      "forks": "14,785",
+      "stars": "95,165",
+      "forks": "14,790",
       "addStars": "3,337",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,508",
-      "forks": "1,218",
+      "stars": "9,568",
+      "forks": "1,226",
       "addStars": "3,996",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "7,547",
-      "forks": "1,243",
+      "stars": "7,633",
+      "forks": "1,256",
       "addStars": "2,937",
       "contributors": [
         {
@@ -318,8 +318,8 @@
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,920",
-      "forks": "2,489",
+      "stars": "23,947",
+      "forks": "2,492",
       "addStars": "1,038",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,694",
-      "forks": "474",
+      "stars": "1,703",
+      "forks": "477",
       "addStars": "446",
       "contributors": [
         {
@@ -392,8 +392,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "273,358",
-      "forks": "62,648",
+      "stars": "273,453",
+      "forks": "62,676",
       "addStars": "3,788",
       "contributors": [
         {
@@ -429,8 +429,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "187,686",
-      "forks": "12,093",
+      "stars": "188,295",
+      "forks": "12,150",
       "addStars": "19,879",
       "contributors": [
         {
@@ -466,8 +466,8 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "73,873",
-      "forks": "9,153",
+      "stars": "73,968",
+      "forks": "9,163",
       "addStars": "8,856",
       "contributors": [
         {
@@ -503,8 +503,8 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,873",
-      "forks": "1,084",
+      "stars": "12,934",
+      "forks": "1,091",
       "addStars": "3,050",
       "contributors": [
         {
@@ -530,8 +530,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "214,322",
-      "forks": "12,730",
+      "stars": "214,500",
+      "forks": "12,744",
       "addStars": "6,805",
       "contributors": [
         {
@@ -567,8 +567,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "9,462",
-      "forks": "1,218",
+      "stars": "9,767",
+      "forks": "1,241",
       "addStars": "876",
       "contributors": [
         {
@@ -604,8 +604,8 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "4,865",
-      "forks": "8,045",
+      "stars": "4,895",
+      "forks": "8,058",
       "addStars": "923",
       "contributors": [
         {
