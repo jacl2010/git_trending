@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Wed, 16 Dec 2026 23:43:44 GMT",
+  "pubDate": "Thu, 17 Dec 2026 04:57:54 GMT",
   "items": [
     {
       "title": "openai/plugins",
@@ -10,9 +10,9 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "10,062",
-      "forks": "1,249",
-      "addStars": "621",
+      "stars": "10,337",
+      "forks": "1,267",
+      "addStars": "620",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,594",
-      "forks": "282",
-      "addStars": "830",
+      "stars": "2,700",
+      "forks": "292",
+      "addStars": "825",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/30751516?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "108,513",
-      "forks": "10,139",
-      "addStars": "2,126",
+      "stars": "108,876",
+      "forks": "10,149",
+      "addStars": "2,118",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/229591595?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "71,243",
-      "forks": "7,020",
-      "addStars": "899",
+      "stars": "71,544",
+      "forks": "7,040",
+      "addStars": "753",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -153,7 +153,7 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "349,547",
+      "stars": "349,869",
       "forks": "29,671",
       "addStars": "1,313",
       "contributors": [
@@ -180,9 +180,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "17,881",
-      "forks": "3,123",
-      "addStars": "2,615",
+      "stars": "18,188",
+      "forks": "3,124",
+      "addStars": "2,614",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
@@ -212,9 +212,9 @@
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "language": "C#",
       "languageColor": "#7355dd",
-      "stars": "1,880",
-      "forks": "136",
-      "addStars": "521",
+      "stars": "1,948",
+      "forks": "141",
+      "addStars": "523",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -249,8 +249,8 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,799",
-      "forks": "2,602",
+      "stars": "14,922",
+      "forks": "2,516",
       "addStars": "1,040",
       "contributors": [
         {
@@ -286,9 +286,9 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,880",
-      "forks": "2,352",
-      "addStars": "170",
+      "stars": "10,996",
+      "forks": "2,362",
+      "addStars": "173",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/62331655?s=40&v=4",
@@ -308,8 +308,8 @@
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,356",
-      "forks": "3,055",
+      "stars": "3,401",
+      "forks": "3,053",
       "addStars": "6",
       "contributors": [
         {
@@ -345,9 +345,9 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,472",
-      "forks": "1,063",
-      "addStars": "77",
+      "stars": "40,561",
+      "forks": "1,069",
+      "addStars": "48",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&v=4",
@@ -377,9 +377,9 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,663",
-      "forks": "2,297",
-      "addStars": "124",
+      "stars": "40,751",
+      "forks": "2,238",
+      "addStars": "33",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7063188?s=40&v=4",
