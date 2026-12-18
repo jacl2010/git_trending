@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Fri, 18 Dec 2026 17:04:00 GMT",
+  "pubDate": "Fri, 18 Dec 2026 21:31:50 GMT",
   "items": [
     {
       "title": "BitterSecurity/Decepticon",
@@ -10,8 +10,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "19,804",
-      "forks": "3,327",
+      "stars": "19,921",
+      "forks": "3,343",
       "addStars": "8,324",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "19,812",
-      "forks": "2,015",
+      "stars": "19,855",
+      "forks": "2,017",
       "addStars": "13,305",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "42,426",
-      "forks": "2,793",
+      "stars": "42,479",
+      "forks": "2,795",
       "addStars": "6,461",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "11,879",
-      "forks": "1,397",
+      "stars": "11,958",
+      "forks": "1,400",
       "addStars": "2,209",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,785",
-      "forks": "2,393",
+      "stars": "25,814",
+      "forks": "2,397",
       "addStars": "4,378",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "25,832",
-      "forks": "876",
+      "stars": "26,017",
+      "forks": "883",
       "addStars": "11,560",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,718",
-      "forks": "344",
+      "stars": "7,752",
+      "forks": "348",
       "addStars": "3,244",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "73,268",
-      "forks": "7,133",
+      "stars": "73,440",
+      "forks": "7,137",
       "addStars": "2,256",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,330",
-      "forks": "647",
+      "stars": "2,335",
+      "forks": "649",
       "addStars": "307",
       "contributors": [
         {
@@ -323,8 +323,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,166",
-      "forks": "1,836",
+      "stars": "22,271",
+      "forks": "1,842",
       "addStars": "5,835",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "95,558",
-      "forks": "14,631",
+      "stars": "95,576",
+      "forks": "14,634",
       "addStars": "3,418",
       "contributors": [
         {
@@ -387,8 +387,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "274,177",
-      "forks": "62,629",
+      "stars": "274,230",
+      "forks": "62,654",
       "addStars": "4,257",
       "contributors": [
         {
@@ -424,8 +424,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,644",
-      "forks": "257",
+      "stars": "3,884",
+      "forks": "265",
       "addStars": "1,093",
       "contributors": [
         {
@@ -456,8 +456,8 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "50,120",
-      "forks": "8,231",
+      "stars": "50,138",
+      "forks": "8,237",
       "addStars": "1,358",
       "contributors": [
         {
@@ -493,8 +493,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,235",
-      "forks": "1,322",
+      "stars": "8,287",
+      "forks": "1,334",
       "addStars": "2,461",
       "contributors": [
         {
@@ -530,8 +530,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "194,073",
-      "forks": "12,542",
+      "stars": "194,330",
+      "forks": "12,563",
       "addStars": "19,640",
       "contributors": [
         {

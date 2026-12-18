@@ -3,7 +3,7 @@
     <title>GitHub All Languages Weekly Trending</title>
     <link>https://github.com/jacl2010/git_trending</link>
     <description>Weekly Trending of All Languages in GitHub</description>
-    <pubDate>Fri, 18 Dec 2026 17:04:00 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 21:31:50 GMT</pubDate>
     <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>19,804</stars>
-      <forks>3,327</forks>
+      <stars>19,921</stars>
+      <forks>3,343</forks>
       <addStars>8,324</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/twobirdsfly/Hentai-Park</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>19,812</stars>
-      <forks>2,015</forks>
+      <stars>19,855</stars>
+      <forks>2,017</forks>
       <addStars>13,305</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/mksglu/context-mode</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>42,426</stars>
-      <forks>2,793</forks>
+      <stars>42,479</stars>
+      <forks>2,795</forks>
       <addStars>6,461</addStars>
       <contributors>
         <contributor>
@@ -115,8 +115,8 @@
       <guid>https://github.com/openai/plugins</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>11,879</stars>
-      <forks>1,397</forks>
+      <stars>11,958</stars>
+      <forks>1,400</forks>
       <addStars>2,209</addStars>
       <contributors>
         <contributor>
@@ -153,8 +153,8 @@
       <guid>https://github.com/langbot-app/LangBot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>25,785</stars>
-      <forks>2,393</forks>
+      <stars>25,814</stars>
+      <forks>2,397</forks>
       <addStars>4,378</addStars>
       <contributors>
         <contributor>
@@ -191,8 +191,8 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>25,832</stars>
-      <forks>876</forks>
+      <stars>26,017</stars>
+      <forks>883</forks>
       <addStars>11,560</addStars>
       <contributors>
         <contributor>
@@ -229,8 +229,8 @@
       <guid>https://github.com/zed-industries/gpui</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>7,718</stars>
-      <forks>344</forks>
+      <stars>7,752</stars>
+      <forks>348</forks>
       <addStars>3,244</addStars>
       <contributors>
         <contributor>
@@ -267,8 +267,8 @@
       <guid>https://github.com/shanraisshan/claude-code-best-practice</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>73,268</stars>
-      <forks>7,133</forks>
+      <stars>73,440</stars>
+      <forks>7,137</forks>
       <addStars>2,256</addStars>
       <contributors>
         <contributor>
@@ -300,8 +300,8 @@
       <guid>https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>2,330</stars>
-      <forks>647</forks>
+      <stars>2,335</stars>
+      <forks>649</forks>
       <addStars>307</addStars>
       <contributors>
         <contributor>
@@ -333,8 +333,8 @@
       <guid>https://github.com/magnitudedev/magnitude</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>22,166</stars>
-      <forks>1,836</forks>
+      <stars>22,271</stars>
+      <forks>1,842</forks>
       <addStars>5,835</addStars>
       <contributors>
         <contributor>
@@ -366,8 +366,8 @@
       <guid>https://github.com/koala73/worldmonitor</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>95,558</stars>
-      <forks>14,631</forks>
+      <stars>95,576</stars>
+      <forks>14,634</forks>
       <addStars>3,418</addStars>
       <contributors>
         <contributor>
@@ -399,8 +399,8 @@
       <guid>https://github.com/NousResearch/hermes-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>274,177</stars>
-      <forks>62,629</forks>
+      <stars>274,230</stars>
+      <forks>62,654</forks>
       <addStars>4,257</addStars>
       <contributors>
         <contributor>
@@ -437,8 +437,8 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>3,644</stars>
-      <forks>257</forks>
+      <stars>3,884</stars>
+      <forks>265</forks>
       <addStars>1,093</addStars>
       <contributors>
         <contributor>
@@ -470,8 +470,8 @@
       <guid>https://github.com/shiyu-coder/Kronos</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>50,120</stars>
-      <forks>8,231</forks>
+      <stars>50,138</stars>
+      <forks>8,237</forks>
       <addStars>1,358</addStars>
       <contributors>
         <contributor>
@@ -508,8 +508,8 @@
       <guid>https://github.com/jesdga95/basalt</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>8,235</stars>
-      <forks>1,322</forks>
+      <stars>8,287</stars>
+      <forks>1,334</forks>
       <addStars>2,461</addStars>
       <contributors>
         <contributor>
@@ -546,8 +546,8 @@
       <guid>https://github.com/stablyai/orca</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>194,073</stars>
-      <forks>12,542</forks>
+      <stars>194,330</stars>
+      <forks>12,563</forks>
       <addStars>19,640</addStars>
       <contributors>
         <contributor>
