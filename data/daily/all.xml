@@ -3,7 +3,7 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/jacl2010/git_trending</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Fri, 18 Dec 2026 12:20:33 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 17:04:00 GMT</pubDate>
     <item>
       <title>mattpocock/skills</title>
       <link>https://github.com/mattpocock/skills</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/mattpocock/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>351,474</stars>
-      <forks>29,801</forks>
+      <stars>351,792</stars>
+      <forks>29,826</forks>
       <addStars>1,242</addStars>
       <contributors>
         <contributor>
@@ -39,9 +39,9 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>3,325</stars>
-      <forks>238</forks>
-      <addStars>812</addStars>
+      <stars>3,643</stars>
+      <forks>257</forks>
+      <addStars>768</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -72,8 +72,8 @@
       <guid>https://github.com/openai/plugins</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>11,790</stars>
-      <forks>1,389</forks>
+      <stars>11,879</stars>
+      <forks>1,397</forks>
       <addStars>1,117</addStars>
       <contributors>
         <contributor>
@@ -110,9 +110,9 @@
       <guid>https://github.com/php/php-src</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>41,935</stars>
-      <forks>8,563</forks>
-      <addStars>17</addStars>
+      <stars>41,957</stars>
+      <forks>8,562</forks>
+      <addStars>41</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2510034?s=40&amp;v=4</avatar>
@@ -148,8 +148,8 @@
       <guid>https://github.com/google-gemini/gemini-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>6,333</stars>
-      <forks>661</forks>
+      <stars>6,457</stars>
+      <forks>670</forks>
       <addStars>711</addStars>
       <contributors>
         <contributor>
@@ -181,8 +181,8 @@
       <guid>https://github.com/commaai/openpilot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>65,632</stars>
-      <forks>11,604</forks>
+      <stars>65,723</stars>
+      <forks>11,607</forks>
       <addStars>715</addStars>
       <contributors>
         <contributor>
@@ -219,8 +219,8 @@
       <guid>https://github.com/shanraisshan/claude-code-best-practice</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>73,081</stars>
-      <forks>7,122</forks>
+      <stars>73,268</stars>
+      <forks>7,133</forks>
       <addStars>1,179</addStars>
       <contributors>
         <contributor>
@@ -252,8 +252,8 @@
       <guid>https://github.com/obra/superpowers</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>340,134</stars>
-      <forks>30,282</forks>
+      <stars>340,270</stars>
+      <forks>30,291</forks>
       <addStars>715</addStars>
       <contributors>
         <contributor>
@@ -290,9 +290,9 @@
       <guid>https://github.com/unitycatalog/unitycatalog</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>3,800</stars>
-      <forks>744</forks>
-      <addStars>137</addStars>
+      <stars>3,860</stars>
+      <forks>748</forks>
+      <addStars>112</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/132314663?s=40&amp;v=4</avatar>
@@ -328,8 +328,8 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>10,255</stars>
-      <forks>874</forks>
+      <stars>10,388</stars>
+      <forks>879</forks>
       <addStars>16</addStars>
       <contributors>
         <contributor>
@@ -361,8 +361,8 @@
       <guid>https://github.com/aquasecurity/trivy</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>40,977</stars>
-      <forks>1,085</forks>
+      <stars>41,029</stars>
+      <forks>1,086</forks>
       <addStars>320</addStars>
       <contributors>
         <contributor>
@@ -394,9 +394,9 @@
       <guid>https://github.com/vllm-project/vllm-ascend</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>3,469</stars>
-      <forks>3,079</forks>
-      <addStars>136</addStars>
+      <stars>3,485</stars>
+      <forks>3,081</forks>
+      <addStars>30</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/10891919?s=40&amp;v=4</avatar>
@@ -432,8 +432,8 @@
       <guid>https://github.com/NVIDIA/physicsnemo</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>3,654</stars>
-      <forks>886</forks>
+      <stars>3,737</stars>
+      <forks>888</forks>
       <addStars>37</addStars>
       <contributors>
         <contributor>
