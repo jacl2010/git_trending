@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Sat, 19 Dec 2026 11:45:20 GMT",
+  "pubDate": "Sat, 19 Dec 2026 16:13:46 GMT",
   "items": [
     {
       "title": "google/GNM",
@@ -10,8 +10,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,314",
-      "forks": "253",
+      "stars": "2,585",
+      "forks": "263",
       "addStars": "329",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "4,597",
-      "forks": "305",
+      "stars": "4,881",
+      "forks": "316",
       "addStars": "1,319",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "51,805",
-      "forks": "7,573",
+      "stars": "51,949",
+      "forks": "7,584",
       "addStars": "83",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "281",
-      "forks": "243",
+      "stars": "350",
+      "forks": "260",
       "addStars": "12",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "352,551",
-      "forks": "29,903",
+      "stars": "352,774",
+      "forks": "29,920",
       "addStars": "1,170",
       "contributors": [
         {
@@ -175,8 +175,8 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "65,993",
-      "forks": "11,628",
+      "stars": "66,073",
+      "forks": "11,631",
       "addStars": "383",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,809",
-      "forks": "893",
+      "stars": "10,917",
+      "forks": "894",
       "addStars": "598",
       "contributors": [
         {
@@ -244,8 +244,8 @@
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,940",
-      "forks": "900",
+      "stars": "4,017",
+      "forks": "905",
       "addStars": "305",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,749",
-      "forks": "2,441",
+      "stars": "24,794",
+      "forks": "2,445",
       "addStars": "75",
       "contributors": [
         {
@@ -318,9 +318,9 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,387",
-      "forks": "3,239",
-      "addStars": "654",
+      "stars": "15,541",
+      "forks": "3,248",
+      "addStars": "334",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127080303?s=40&v=4",
@@ -340,9 +340,9 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "14,726",
-      "forks": "743",
-      "addStars": "245",
+      "stars": "14,818",
+      "forks": "747",
+      "addStars": "189",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5541715?s=40&v=4",
@@ -377,9 +377,9 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "121,944",
-      "forks": "7,934",
-      "addStars": "108",
+      "stars": "122,096",
+      "forks": "7,946",
+      "addStars": "197",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/27055614?s=40&v=4",
@@ -409,8 +409,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,787",
-      "forks": "691",
+      "stars": "6,921",
+      "forks": "705",
       "addStars": "464",
       "contributors": [
         {
@@ -441,9 +441,9 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "40,315",
-      "forks": "6,549",
-      "addStars": "62",
+      "stars": "40,472",
+      "forks": "6,561",
+      "addStars": "241",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
