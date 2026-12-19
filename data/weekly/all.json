@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Fri, 18 Dec 2026 21:31:50 GMT",
+  "pubDate": "Sat, 19 Dec 2026 04:16:49 GMT",
   "items": [
     {
       "title": "BitterSecurity/Decepticon",
@@ -10,9 +10,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "19,921",
-      "forks": "3,343",
-      "addStars": "8,324",
+      "stars": "20,065",
+      "forks": "3,369",
+      "addStars": "8,898",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "19,855",
-      "forks": "2,017",
-      "addStars": "13,305",
+      "stars": "19,965",
+      "forks": "2,029",
+      "addStars": "12,361",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/96719161?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "42,479",
-      "forks": "2,795",
-      "addStars": "6,461",
+      "stars": "42,568",
+      "forks": "2,802",
+      "addStars": "6,346",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "11,958",
-      "forks": "1,400",
-      "addStars": "2,209",
+      "stars": "12,060",
+      "forks": "1,412",
+      "addStars": "3,250",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,814",
-      "forks": "2,397",
-      "addStars": "4,378",
+      "stars": "25,868",
+      "forks": "2,406",
+      "addStars": "3,197",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,017",
-      "forks": "883",
-      "addStars": "11,560",
+      "stars": "26,335",
+      "forks": "897",
+      "addStars": "11,510",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
@@ -222,9 +222,9 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,752",
-      "forks": "348",
-      "addStars": "3,244",
+      "stars": "7,793",
+      "forks": "354",
+      "addStars": "2,593",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&v=4",
@@ -259,9 +259,9 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "73,440",
-      "forks": "7,137",
-      "addStars": "2,256",
+      "stars": "73,684",
+      "forks": "7,150",
+      "addStars": "3,360",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -291,9 +291,9 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,335",
-      "forks": "649",
-      "addStars": "307",
+      "stars": "2,344",
+      "forks": "650",
+      "addStars": "293",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1209372?s=40&v=4",
@@ -323,9 +323,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,271",
-      "forks": "1,842",
-      "addStars": "5,835",
+      "stars": "22,425",
+      "forks": "1,860",
+      "addStars": "4,978",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -355,9 +355,9 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "95,576",
-      "forks": "14,634",
-      "addStars": "3,418",
+      "stars": "95,614",
+      "forks": "14,636",
+      "addStars": "2,963",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/996596?s=40&v=4",
@@ -387,9 +387,9 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "274,230",
-      "forks": "62,654",
-      "addStars": "4,257",
+      "stars": "274,321",
+      "forks": "62,678",
+      "addStars": "3,924",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
@@ -424,9 +424,9 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,884",
-      "forks": "265",
-      "addStars": "1,093",
+      "stars": "4,187",
+      "forks": "286",
+      "addStars": "1,599",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -456,9 +456,9 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "50,138",
-      "forks": "8,237",
-      "addStars": "1,358",
+      "stars": "50,170",
+      "forks": "8,242",
+      "addStars": "1,406",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65760973?s=40&v=4",
@@ -493,9 +493,9 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,287",
-      "forks": "1,334",
-      "addStars": "2,461",
+      "stars": "8,343",
+      "forks": "1,354",
+      "addStars": "2,300",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
@@ -530,9 +530,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "194,330",
-      "forks": "12,563",
-      "addStars": "19,640",
+      "stars": "194,796",
+      "forks": "12,593",
+      "addStars": "19,242",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
