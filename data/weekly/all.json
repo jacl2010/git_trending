@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Sun, 20 Dec 2026 16:29:50 GMT",
+  "pubDate": "Sun, 20 Dec 2026 21:01:42 GMT",
   "items": [
     {
       "title": "BitterSecurity/Decepticon",
@@ -10,8 +10,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,904",
-      "forks": "3,512",
+      "stars": "21,017",
+      "forks": "3,534",
       "addStars": "9,188",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,393",
-      "forks": "1,456",
+      "stars": "12,427",
+      "forks": "1,457",
       "addStars": "3,634",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "74,312",
-      "forks": "7,201",
+      "stars": "74,392",
+      "forks": "7,205",
       "addStars": "4,166",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "20,731",
-      "forks": "2,102",
+      "stars": "20,939",
+      "forks": "2,111",
       "addStars": "11,441",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "28,787",
-      "forks": "959",
+      "stars": "29,005",
+      "forks": "966",
       "addStars": "11,610",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,365",
-      "forks": "420",
+      "stars": "6,665",
+      "forks": "445",
       "addStars": "3,162",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "43,114",
-      "forks": "2,839",
+      "stars": "43,181",
+      "forks": "2,843",
       "addStars": "5,515",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,533",
-      "forks": "517",
+      "stars": "5,564",
+      "forks": "518",
       "addStars": "1,794",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,393",
-      "forks": "735",
+      "stars": "7,423",
+      "forks": "737",
       "addStars": "1,508",
       "contributors": [
         {
@@ -313,8 +313,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,236",
-      "forks": "1,954",
+      "stars": "23,332",
+      "forks": "1,962",
       "addStars": "4,755",
       "contributors": [
         {
@@ -345,8 +345,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "274,780",
-      "forks": "62,795",
+      "stars": "274,831",
+      "forks": "62,820",
       "addStars": "3,944",
       "contributors": [
         {
@@ -382,8 +382,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "26,256",
-      "forks": "2,453",
+      "stars": "26,284",
+      "forks": "2,456",
       "addStars": "2,531",
       "contributors": [
         {
@@ -419,8 +419,8 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "50,367",
-      "forks": "8,267",
+      "stars": "50,382",
+      "forks": "8,269",
       "addStars": "1,443",
       "contributors": [
         {
@@ -456,8 +456,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "353,631",
-      "forks": "29,972",
+      "stars": "353,756",
+      "forks": "29,977",
       "addStars": "7,742",
       "contributors": [
         {
@@ -488,8 +488,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "198,389",
-      "forks": "12,836",
+      "stars": "198,668",
+      "forks": "12,858",
       "addStars": "19,157",
       "contributors": [
         {

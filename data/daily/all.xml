@@ -3,7 +3,7 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/jacl2010/git_trending</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 16:29:50 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 21:01:42 GMT</pubDate>
     <item>
       <title>google/GNM</title>
       <link>https://github.com/google/GNM</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/google/GNM</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>3,776</stars>
-      <forks>355</forks>
+      <stars>4,024</stars>
+      <forks>377</forks>
       <addStars>1,241</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/HiveForensics-AI/knolo-core</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>664</stars>
-      <forks>301</forks>
+      <stars>741</stars>
+      <forks>310</forks>
       <addStars>326</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>6,365</stars>
-      <forks>420</forks>
+      <stars>6,665</stars>
+      <forks>444</forks>
       <addStars>1,368</addStars>
       <contributors>
         <contributor>
@@ -120,8 +120,8 @@
       <guid>https://github.com/ag-ui-protocol/ag-ui</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>23,203</stars>
-      <forks>2,057</forks>
+      <stars>23,281</stars>
+      <forks>2,061</forks>
       <addStars>91</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/1jehuang/jcode</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>22,920</stars>
-      <forks>2,711</forks>
+      <stars>23,003</stars>
+      <forks>2,723</forks>
       <addStars>180</addStars>
       <contributors>
         <contributor>
@@ -191,8 +191,8 @@
       <guid>https://github.com/antirez/ds4</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>24,979</stars>
-      <forks>2,456</forks>
+      <stars>25,019</stars>
+      <forks>2,458</forks>
       <addStars>202</addStars>
       <contributors>
         <contributor>
@@ -229,8 +229,8 @@
       <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>52,557</stars>
-      <forks>7,634</forks>
+      <stars>52,685</stars>
+      <forks>7,643</forks>
       <addStars>613</addStars>
       <contributors>
         <contributor>
@@ -262,8 +262,8 @@
       <guid>https://github.com/google-research/harness2</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>30,682</stars>
-      <forks>3,062</forks>
+      <stars>30,810</stars>
+      <forks>3,071</forks>
       <addStars>357</addStars>
       <contributors>
         <contributor>
@@ -300,8 +300,8 @@
       <guid>https://github.com/SnailSploit/Claude-Red</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>12,804</stars>
-      <forks>1,835</forks>
+      <stars>12,880</stars>
+      <forks>1,838</forks>
       <addStars>191</addStars>
       <contributors>
         <contributor>
@@ -338,8 +338,8 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>11,473</stars>
-      <forks>919</forks>
+      <stars>11,648</stars>
+      <forks>931</forks>
       <addStars>532</addStars>
       <contributors>
         <contributor>
@@ -371,7 +371,7 @@
       <guid>https://github.com/immich-app/immich</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>122,736</stars>
+      <stars>122,881</stars>
       <forks>7,975</forks>
       <addStars>684</addStars>
       <contributors>
@@ -404,8 +404,8 @@
       <guid>https://github.com/openhackai/OpenHack</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>2,580</stars>
-      <forks>499</forks>
+      <stars>2,790</stars>
+      <forks>524</forks>
       <addStars>512</addStars>
       <contributors>
         <contributor>
@@ -426,52 +426,14 @@
       </contributors>
     </item>
     <item>
-      <title>ZigZagBoi1/V14.00-v14.23-Research</title>
-      <link>https://github.com/ZigZagBoi1/V14.00-v14.23-Research</link>
-      <description>Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.</description>
-      <guid>https://github.com/ZigZagBoi1/V14.00-v14.23-Research</guid>
-      <language>Assembly</language>
-      <languageColor>#6E4C13</languageColor>
-      <stars>877</stars>
-      <forks>175</forks>
-      <addStars>42</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/225966405?s=40&amp;v=4</avatar>
-          <name>ng643</name>
-          <url>https://github.com/ng643</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/66926735?s=40&amp;v=4</avatar>
-          <name>ZigZagBoi1</name>
-          <url>https://github.com/ZigZagBoi1</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/268842018?s=40&amp;v=4</avatar>
-          <name>ArjunD717</name>
-          <url>https://github.com/ArjunD717</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/62601652?s=40&amp;v=4</avatar>
-          <name>4TheDoctor</name>
-          <url>https://github.com/4TheDoctor</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>debpalash/VoiceStudio</title>
       <link>https://github.com/debpalash/VoiceStudio</link>
       <description>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</description>
       <guid>https://github.com/debpalash/VoiceStudio</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>130,996</stars>
-      <forks>14,775</forks>
+      <stars>131,283</stars>
+      <forks>14,798</forks>
       <addStars>656</addStars>
       <contributors>
         <contributor>
