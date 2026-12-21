@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Mon, 21 Dec 2026 14:44:17 GMT",
+  "pubDate": "Mon, 21 Dec 2026 20:33:37 GMT",
   "items": [
     {
       "title": "BitterSecurity/Decepticon",
@@ -10,8 +10,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,532",
-      "forks": "3,619",
+      "stars": "21,741",
+      "forks": "3,641",
       "addStars": "9,491",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,161",
-      "forks": "528",
+      "stars": "8,609",
+      "forks": "557",
       "addStars": "4,287",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,566",
-      "forks": "1,472",
+      "stars": "12,604",
+      "forks": "1,475",
       "addStars": "3,746",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "74,659",
-      "forks": "7,228",
+      "stars": "74,790",
+      "forks": "7,238",
       "addStars": "4,495",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "23,113",
-      "forks": "2,288",
+      "stars": "23,524",
+      "forks": "2,310",
       "addStars": "10,070",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "30,506",
-      "forks": "1,015",
+      "stars": "30,848",
+      "forks": "1,024",
       "addStars": "11,319",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,551",
-      "forks": "747",
+      "stars": "7,593",
+      "forks": "751",
       "addStars": "2,090",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "11,409",
-      "forks": "1,256",
+      "stars": "11,532",
+      "forks": "1,264",
       "addStars": "419",
       "contributors": [
         {
@@ -271,8 +271,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "354,374",
-      "forks": "30,037",
+      "stars": "354,551",
+      "forks": "30,018",
       "addStars": "7,773",
       "contributors": [
         {
@@ -303,8 +303,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,662",
-      "forks": "1,991",
+      "stars": "23,800",
+      "forks": "1,999",
       "addStars": "4,510",
       "contributors": [
         {
@@ -335,8 +335,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "275,088",
-      "forks": "62,895",
+      "stars": "275,181",
+      "forks": "62,925",
       "addStars": "3,706",
       "contributors": [
         {
@@ -372,8 +372,8 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,516",
-      "forks": "2,609",
+      "stars": "15,558",
+      "forks": "2,619",
       "addStars": "3,324",
       "contributors": [
         {
@@ -409,8 +409,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "12,237",
-      "forks": "955",
+      "stars": "12,421",
+      "forks": "964",
       "addStars": "1,326",
       "contributors": [
         {
