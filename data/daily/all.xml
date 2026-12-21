@@ -3,7 +3,7 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/jacl2010/git_trending</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 21:01:42 GMT</pubDate>
+    <pubDate>Mon, 21 Dec 2026 04:28:49 GMT</pubDate>
     <item>
       <title>google/GNM</title>
       <link>https://github.com/google/GNM</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/google/GNM</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>4,024</stars>
-      <forks>377</forks>
-      <addStars>1,241</addStars>
+      <stars>4,593</stars>
+      <forks>406</forks>
+      <addStars>1,240</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1136795?s=40&amp;v=4</avatar>
@@ -49,9 +49,9 @@
       <guid>https://github.com/HiveForensics-AI/knolo-core</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>741</stars>
-      <forks>310</forks>
-      <addStars>326</addStars>
+      <stars>915</stars>
+      <forks>334</forks>
+      <addStars>327</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/48400442?s=40&amp;v=4</avatar>
@@ -87,9 +87,9 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>6,665</stars>
-      <forks>444</forks>
-      <addStars>1,368</addStars>
+      <stars>7,239</stars>
+      <forks>474</forks>
+      <addStars>1,369</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -120,9 +120,9 @@
       <guid>https://github.com/ag-ui-protocol/ag-ui</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>23,281</stars>
-      <forks>2,061</forks>
-      <addStars>91</addStars>
+      <stars>23,455</stars>
+      <forks>2,068</forks>
+      <addStars>57</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/11162004?s=40&amp;v=4</avatar>
@@ -158,8 +158,8 @@
       <guid>https://github.com/1jehuang/jcode</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>23,003</stars>
-      <forks>2,723</forks>
+      <stars>23,153</stars>
+      <forks>2,735</forks>
       <addStars>180</addStars>
       <contributors>
         <contributor>
@@ -191,8 +191,8 @@
       <guid>https://github.com/antirez/ds4</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>25,019</stars>
-      <forks>2,458</forks>
+      <stars>25,107</stars>
+      <forks>2,461</forks>
       <addStars>202</addStars>
       <contributors>
         <contributor>
@@ -229,8 +229,8 @@
       <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>52,685</stars>
-      <forks>7,643</forks>
+      <stars>52,931</stars>
+      <forks>7,650</forks>
       <addStars>613</addStars>
       <contributors>
         <contributor>
@@ -262,9 +262,9 @@
       <guid>https://github.com/google-research/harness2</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>30,810</stars>
-      <forks>3,071</forks>
-      <addStars>357</addStars>
+      <stars>31,104</stars>
+      <forks>3,088</forks>
+      <addStars>352</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/63894509?s=40&amp;v=4</avatar>
@@ -300,9 +300,9 @@
       <guid>https://github.com/SnailSploit/Claude-Red</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>12,880</stars>
-      <forks>1,838</forks>
-      <addStars>191</addStars>
+      <stars>13,063</stars>
+      <forks>1,850</forks>
+      <addStars>188</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/95986478?s=40&amp;v=4</avatar>
@@ -338,9 +338,9 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>11,648</stars>
-      <forks>931</forks>
-      <addStars>532</addStars>
+      <stars>11,930</stars>
+      <forks>942</forks>
+      <addStars>533</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/61503739?s=40&amp;v=4</avatar>
@@ -371,9 +371,9 @@
       <guid>https://github.com/immich-app/immich</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>122,881</stars>
-      <forks>7,975</forks>
-      <addStars>684</addStars>
+      <stars>123,097</stars>
+      <forks>7,989</forks>
+      <addStars>682</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/27055614?s=40&amp;v=4</avatar>
@@ -404,9 +404,9 @@
       <guid>https://github.com/openhackai/OpenHack</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>2,790</stars>
-      <forks>524</forks>
-      <addStars>512</addStars>
+      <stars>3,136</stars>
+      <forks>563</forks>
+      <addStars>511</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/5569219?s=40&amp;v=4</avatar>
@@ -432,9 +432,9 @@
       <guid>https://github.com/debpalash/VoiceStudio</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>131,283</stars>
-      <forks>14,798</forks>
-      <addStars>656</addStars>
+      <stars>131,771</stars>
+      <forks>14,831</forks>
+      <addStars>659</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/4178343?s=40&amp;v=4</avatar>
