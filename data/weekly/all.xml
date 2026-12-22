@@ -3,7 +3,7 @@
     <title>GitHub All Languages Weekly Trending</title>
     <link>https://github.com/jacl2010/git_trending</link>
     <description>Weekly Trending of All Languages in GitHub</description>
-    <pubDate>Mon, 21 Dec 2026 23:59:45 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 05:51:49 GMT</pubDate>
     <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>21,871</stars>
-      <forks>3,671</forks>
-      <addStars>9,491</addStars>
+      <stars>22,051</stars>
+      <forks>3,719</forks>
+      <addStars>8,514</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/31537001?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>8,780</stars>
-      <forks>568</forks>
-      <addStars>4,287</addStars>
+      <stars>9,301</stars>
+      <forks>593</forks>
+      <addStars>6,203</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -77,9 +77,9 @@
       <guid>https://github.com/openai/plugins</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>12,622</stars>
-      <forks>1,478</forks>
-      <addStars>3,746</addStars>
+      <stars>12,661</stars>
+      <forks>1,484</forks>
+      <addStars>3,891</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/239646192?s=40&amp;v=4</avatar>
@@ -115,9 +115,9 @@
       <guid>https://github.com/shanraisshan/claude-code-best-practice</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>74,836</stars>
-      <forks>7,243</forks>
-      <addStars>4,495</addStars>
+      <stars>74,905</stars>
+      <forks>7,247</forks>
+      <addStars>4,857</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -148,9 +148,9 @@
       <guid>https://github.com/twobirdsfly/Hentai-Park</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>23,585</stars>
-      <forks>2,315</forks>
-      <addStars>10,070</addStars>
+      <stars>23,869</stars>
+      <forks>2,337</forks>
+      <addStars>9,060</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/96719161?s=40&amp;v=4</avatar>
@@ -186,9 +186,9 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>30,952</stars>
-      <forks>1,027</forks>
-      <addStars>11,319</addStars>
+      <stars>31,560</stars>
+      <forks>1,049</forks>
+      <addStars>11,237</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/101520596?s=40&amp;v=4</avatar>
@@ -224,9 +224,9 @@
       <guid>https://github.com/google-gemini/gemini-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>7,608</stars>
-      <forks>752</forks>
-      <addStars>2,090</addStars>
+      <stars>7,649</stars>
+      <forks>760</forks>
+      <addStars>2,247</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4</avatar>
@@ -257,14 +257,19 @@
       <guid>https://github.com/deepseek-ai/3FS</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>11,581</stars>
-      <forks>1,265</forks>
-      <addStars>419</addStars>
+      <stars>11,755</stars>
+      <forks>1,269</forks>
+      <addStars>830</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/5056899?s=40&amp;v=4</avatar>
           <name>mrin9</name>
           <url>https://github.com/mrin9</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25190284?s=40&amp;v=4</avatar>
+          <name>nautaa</name>
+          <url>https://github.com/nautaa</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/91060732?s=40&amp;v=4</avatar>
@@ -280,9 +285,9 @@
       <guid>https://github.com/mattpocock/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>354,632</stars>
-      <forks>30,025</forks>
-      <addStars>7,773</addStars>
+      <stars>354,832</stars>
+      <forks>30,041</forks>
+      <addStars>7,815</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/28293365?s=40&amp;v=4</avatar>
@@ -313,9 +318,9 @@
       <guid>https://github.com/magnitudedev/magnitude</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>23,863</stars>
-      <forks>2,002</forks>
-      <addStars>4,510</addStars>
+      <stars>23,972</stars>
+      <forks>2,008</forks>
+      <addStars>4,335</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/28166244?s=40&amp;v=4</avatar>
@@ -346,9 +351,9 @@
       <guid>https://github.com/NousResearch/hermes-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>275,207</stars>
-      <forks>62,945</forks>
-      <addStars>3,706</addStars>
+      <stars>275,282</stars>
+      <forks>62,972</forks>
+      <addStars>3,412</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/127238744?s=40&amp;v=4</avatar>
@@ -384,9 +389,9 @@
       <guid>https://github.com/horizon-rust/horizon</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,578</stars>
-      <forks>2,620</forks>
-      <addStars>3,324</addStars>
+      <stars>15,625</stars>
+      <forks>2,625</forks>
+      <addStars>3,261</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -422,9 +427,9 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>12,512</stars>
-      <forks>969</forks>
-      <addStars>1,326</addStars>
+      <stars>12,734</stars>
+      <forks>981</forks>
+      <addStars>2,079</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/61503739?s=40&amp;v=4</avatar>

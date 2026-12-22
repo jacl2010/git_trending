@@ -3,7 +3,40 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/jacl2010/git_trending</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Mon, 21 Dec 2026 23:59:45 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 05:51:49 GMT</pubDate>
+    <item>
+      <title>sickn33/agentic-awesome-skills</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <description>3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
+      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>53,641</stars>
+      <forks>7,722</forks>
+      <addStars>753</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/184072420?s=40&amp;v=4</avatar>
+          <name>sickn33</name>
+          <url>https://github.com/sickn33</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/188885273?s=40&amp;v=4</avatar>
+          <name>sck000</name>
+          <url>https://github.com/sck000</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/84014263?s=40&amp;v=4</avatar>
+          <name>WHOISABHISHEKADHIKARI</name>
+          <url>https://github.com/WHOISABHISHEKADHIKARI</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
@@ -11,9 +44,9 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>8,781</stars>
-      <forks>568</forks>
-      <addStars>1,919</addStars>
+      <stars>9,301</stars>
+      <forks>593</forks>
+      <addStars>1,926</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -44,9 +77,9 @@
       <guid>https://github.com/google/GNM</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>6,566</stars>
-      <forks>582</forks>
-      <addStars>1,826</addStars>
+      <stars>7,140</stars>
+      <forks>623</forks>
+      <addStars>1,839</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1136795?s=40&amp;v=4</avatar>
@@ -82,9 +115,9 @@
       <guid>https://github.com/openhackai/OpenHack</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>4,052</stars>
-      <forks>664</forks>
-      <addStars>1,189</addStars>
+      <stars>4,317</stars>
+      <forks>694</forks>
+      <addStars>1,134</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/5569219?s=40&amp;v=4</avatar>
@@ -110,9 +143,9 @@
       <guid>https://github.com/debpalash/VoiceStudio</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>133,111</stars>
-      <forks>14,963</forks>
-      <addStars>1,738</addStars>
+      <stars>133,514</stars>
+      <forks>14,998</forks>
+      <addStars>1,640</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/4178343?s=40&amp;v=4</avatar>
@@ -148,9 +181,9 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>12,512</stars>
-      <forks>969</forks>
-      <addStars>791</addStars>
+      <stars>12,734</stars>
+      <forks>981</forks>
+      <addStars>793</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/61503739?s=40&amp;v=4</avatar>
@@ -181,9 +214,9 @@
       <guid>https://github.com/HKUDS/Vibe-Trading</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>41,678</stars>
-      <forks>6,699</forks>
-      <addStars>302</addStars>
+      <stars>41,882</stars>
+      <forks>6,711</forks>
+      <addStars>311</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/127300695?s=40&amp;v=4</avatar>
@@ -214,9 +247,9 @@
       <guid>https://github.com/NVIDIA/garak</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>11,861</stars>
-      <forks>1,819</forks>
-      <addStars>647</addStars>
+      <stars>12,072</stars>
+      <forks>1,844</forks>
+      <addStars>678</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/121934?s=40&amp;v=4</avatar>
@@ -247,9 +280,9 @@
       <guid>https://github.com/scenario-labs/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>5,660</stars>
-      <forks>542</forks>
-      <addStars>102</addStars>
+      <stars>5,818</stars>
+      <forks>546</forks>
+      <addStars>115</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1057302?s=40&amp;v=4</avatar>
@@ -280,9 +313,9 @@
       <guid>https://github.com/affaan-m/ECC</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>326,297</stars>
-      <forks>47,655</forks>
-      <addStars>605</addStars>
+      <stars>326,421</stars>
+      <forks>47,664</forks>
+      <addStars>616</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/124439313?s=40&amp;v=4</avatar>
@@ -304,11 +337,6 @@
           <name>montjeffrey</name>
           <url>https://github.com/montjeffrey</url>
         </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/132809511?s=40&amp;v=4</avatar>
-          <name>Afloat16</name>
-          <url>https://github.com/Afloat16</url>
-        </contributor>
       </contributors>
     </item>
     <item>
@@ -318,9 +346,9 @@
       <guid>https://github.com/1jehuang/jcode</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>23,420</stars>
-      <forks>2,759</forks>
-      <addStars>454</addStars>
+      <stars>23,511</stars>
+      <forks>2,763</forks>
+      <addStars>442</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/94247773?s=40&amp;v=4</avatar>
@@ -351,9 +379,9 @@
       <guid>https://github.com/HuskerMinion/techo5</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>1,707</stars>
-      <forks>226</forks>
-      <addStars>158</addStars>
+      <stars>1,808</stars>
+      <forks>229</forks>
+      <addStars>159</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4</avatar>
@@ -389,8 +417,8 @@
       <guid>https://github.com/HiveForensics-AI/knolo-core</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>1,181</stars>
-      <forks>364</forks>
+      <stars>1,256</stars>
+      <forks>371</forks>
       <addStars>471</addStars>
       <contributors>
         <contributor>
@@ -421,20 +449,58 @@
       </contributors>
     </item>
     <item>
+      <title>anomalyco/rune</title>
+      <link>https://github.com/anomalyco/rune</link>
+      <description>Rune: Native UI framework</description>
+      <guid>https://github.com/anomalyco/rune</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>13,651</stars>
+      <forks>614</forks>
+      <addStars>221</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10430890?s=40&amp;v=4</avatar>
+          <name>Hona</name>
+          <url>https://github.com/Hona</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7587245?s=40&amp;v=4</avatar>
+          <name>kitlangton</name>
+          <url>https://github.com/kitlangton</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/826656?s=40&amp;v=4</avatar>
+          <name>thdxr</name>
+          <url>https://github.com/thdxr</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/335157?s=40&amp;v=4</avatar>
+          <name>kommander</name>
+          <url>https://github.com/kommander</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>deepseek-ai/3FS</title>
       <link>https://github.com/deepseek-ai/3FS</link>
       <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
       <guid>https://github.com/deepseek-ai/3FS</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>11,581</stars>
-      <forks>1,265</forks>
-      <addStars>482</addStars>
+      <stars>11,755</stars>
+      <forks>1,269</forks>
+      <addStars>396</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/5056899?s=40&amp;v=4</avatar>
           <name>mrin9</name>
           <url>https://github.com/mrin9</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25190284?s=40&amp;v=4</avatar>
+          <name>nautaa</name>
+          <url>https://github.com/nautaa</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/91060732?s=40&amp;v=4</avatar>
@@ -450,9 +516,9 @@
       <guid>https://github.com/ZhuLinsen/daily_stock_analysis</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>78,121</stars>
-      <forks>60,258</forks>
-      <addStars>110</addStars>
+      <stars>78,304</stars>
+      <forks>60,290</forks>
+      <addStars>137</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/42829555?s=40&amp;v=4</avatar>
@@ -488,9 +554,9 @@
       <guid>https://github.com/MengTo/Skills</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>12,411</stars>
-      <forks>1,356</forks>
-      <addStars>550</addStars>
+      <stars>12,643</stars>
+      <forks>1,363</forks>
+      <addStars>505</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1065452?s=40&amp;v=4</avatar>
