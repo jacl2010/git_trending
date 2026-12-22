@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Tue, 22 Dec 2026 18:28:38 GMT",
+  "pubDate": "Tue, 22 Dec 2026 22:42:47 GMT",
   "items": [
     {
       "title": "Leonxlnx/cinetic",
@@ -10,8 +10,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "10,196",
-      "forks": "631",
+      "stars": "10,365",
+      "forks": "642",
       "addStars": "6,203",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,763",
-      "forks": "1,493",
+      "stars": "12,783",
+      "forks": "1,494",
       "addStars": "3,891",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "75,111",
+      "stars": "75,169",
       "forks": "7,272",
       "addStars": "4,857",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "22,477",
-      "forks": "3,797",
+      "stars": "22,589",
+      "forks": "3,821",
       "addStars": "8,514",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "12,039",
-      "forks": "1,290",
+      "stars": "12,097",
+      "forks": "1,291",
       "addStars": "830",
       "contributors": [
         {
@@ -170,8 +170,8 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,742",
-      "forks": "407",
+      "stars": "3,763",
+      "forks": "410",
       "addStars": "2,750",
       "contributors": [
         {
@@ -207,8 +207,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,673",
-      "forks": "1,084",
+      "stars": "32,806",
+      "forks": "1,087",
       "addStars": "11,237",
       "contributors": [
         {
@@ -244,8 +244,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,728",
-      "forks": "768",
+      "stars": "7,751",
+      "forks": "769",
       "addStars": "2,247",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "24,320",
-      "forks": "2,368",
+      "stars": "24,350",
+      "forks": "2,371",
       "addStars": "9,060",
       "contributors": [
         {
@@ -313,8 +313,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,107",
-      "forks": "999",
+      "stars": "13,215",
+      "forks": "1,004",
       "addStars": "2,079",
       "contributors": [
         {
@@ -345,8 +345,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "355,323",
-      "forks": "30,088",
+      "stars": "355,409",
+      "forks": "30,095",
       "addStars": "7,815",
       "contributors": [
         {
@@ -377,7 +377,7 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "66,532",
+      "stars": "66,559",
       "forks": "11,687",
       "addStars": "2,104",
       "contributors": [
@@ -414,8 +414,8 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,715",
-      "forks": "2,629",
+      "stars": "15,751",
+      "forks": "2,630",
       "addStars": "3,261",
       "contributors": [
         {
@@ -451,8 +451,8 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,389",
-      "forks": "3,355",
+      "stars": "16,421",
+      "forks": "3,357",
       "addStars": "1,794",
       "contributors": [
         {
@@ -473,8 +473,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "42,291",
-      "forks": "6,743",
+      "stars": "42,365",
+      "forks": "6,746",
       "addStars": "1,452",
       "contributors": [
         {
