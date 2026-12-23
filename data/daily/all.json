@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Wed, 23 Dec 2026 05:07:39 GMT",
+  "pubDate": "Wed, 23 Dec 2026 13:27:34 GMT",
   "items": [
     {
       "title": "NVIDIA/NOCA",
@@ -10,9 +10,9 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,301",
-      "forks": "808",
-      "addStars": "2,518",
+      "stars": "10,238",
+      "forks": "857",
+      "addStars": "2,976",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/75244191?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,405",
-      "forks": "759",
-      "addStars": "2,312",
+      "stars": "8,726",
+      "forks": "786",
+      "addStars": "1,059",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1136795?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "12,235",
-      "forks": "1,295",
-      "addStars": "568",
+      "stars": "12,401",
+      "forks": "1,305",
+      "addStars": "494",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "26,806",
-      "forks": "2,233",
-      "addStars": "117",
+      "stars": "26,985",
+      "forks": "2,249",
+      "addStars": "430",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/277152880?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "54,297",
-      "forks": "7,783",
-      "addStars": "828",
+      "stars": "54,549",
+      "forks": "7,799",
+      "addStars": "539",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
@@ -180,9 +180,9 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "42,577",
-      "forks": "6,762",
-      "addStars": "838",
+      "stars": "42,855",
+      "forks": "6,778",
+      "addStars": "744",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
@@ -212,9 +212,9 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,615",
-      "forks": "1,881",
-      "addStars": "1,025",
+      "stars": "12,762",
+      "forks": "1,892",
+      "addStars": "508",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/121934?s=40&v=4",
@@ -244,9 +244,9 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "32,582",
-      "forks": "3,216",
-      "addStars": "510",
+      "stars": "32,817",
+      "forks": "3,226",
+      "addStars": "839",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/63894509?s=40&v=4",
@@ -281,9 +281,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "60,084",
-      "forks": "4,658",
-      "addStars": "63",
+      "stars": "60,219",
+      "forks": "4,668",
+      "addStars": "419",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/254839944?s=40&v=4",
@@ -318,9 +318,9 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "5,154",
-      "forks": "797",
-      "addStars": "1,089",
+      "stars": "5,450",
+      "forks": "828",
+      "addStars": "821",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5569219?s=40&v=4",
@@ -345,9 +345,9 @@
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "13,265",
-      "forks": "1,399",
-      "addStars": "920",
+      "stars": "13,445",
+      "forks": "1,407",
+      "addStars": "571",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1065452?s=40&v=4",
@@ -372,9 +372,9 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,791",
-      "forks": "2,780",
-      "addStars": "338",
+      "stars": "23,868",
+      "forks": "2,783",
+      "addStars": "269",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
@@ -404,9 +404,9 @@
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "175,462",
-      "forks": "78,585",
-      "addStars": "22",
+      "stars": "175,547",
+      "forks": "78,591",
+      "addStars": "310",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/98681?s=40&v=4",
@@ -436,9 +436,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "167,568",
-      "forks": "17,528",
-      "addStars": "432",
+      "stars": "168,014",
+      "forks": "17,562",
+      "addStars": "1,255",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -473,9 +473,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,366",
-      "forks": "1,012",
-      "addStars": "802",
+      "stars": "13,581",
+      "forks": "1,022",
+      "addStars": "648",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
@@ -505,9 +505,9 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "128,632",
-      "forks": "16,724",
-      "addStars": "321",
+      "stars": "128,810",
+      "forks": "16,742",
+      "addStars": "534",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/514052?s=40&v=4",
@@ -542,9 +542,9 @@
       "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "7,564",
-      "forks": "359",
-      "addStars": "127",
+      "stars": "7,724",
+      "forks": "362",
+      "addStars": "495",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/14873517?s=40&v=4",
@@ -569,9 +569,9 @@
       "description": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "84,848",
-      "forks": "9,341",
-      "addStars": "42",
+      "stars": "84,937",
+      "forks": "9,344",
+      "addStars": "291",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/49056869?s=40&v=4",
@@ -601,9 +601,9 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "10,678",
-      "forks": "661",
-      "addStars": "1,949",
+      "stars": "11,129",
+      "forks": "685",
+      "addStars": "1,287",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -633,9 +633,9 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "100,838",
-      "forks": "14,755",
-      "addStars": "417",
+      "stars": "101,210",
+      "forks": "14,789",
+      "addStars": "858",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1267200?s=40&v=4",
