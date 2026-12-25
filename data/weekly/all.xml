@@ -3,7 +3,7 @@
     <title>GitHub All Languages Weekly Trending</title>
     <link>https://github.com/jacl2010/git_trending</link>
     <description>Weekly Trending of All Languages in GitHub</description>
-    <pubDate>Fri, 25 Dec 2026 18:02:51 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 22:25:17 GMT</pubDate>
     <item>
       <title>Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>12,760</stars>
-      <forks>796</forks>
+      <stars>12,859</stars>
+      <forks>799</forks>
       <addStars>9,476</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/deepseek-ai/3FS</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>12,785</stars>
-      <forks>1,341</forks>
+      <stars>12,805</stars>
+      <forks>1,342</forks>
       <addStars>2,094</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>11,186</stars>
-      <forks>1,043</forks>
+      <stars>11,408</stars>
+      <forks>1,061</forks>
       <addStars>3,416</addStars>
       <contributors>
         <contributor>
@@ -120,7 +120,7 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>14,428</stars>
+      <stars>14,449</stars>
       <forks>1,060</forks>
       <addStars>3,757</addStars>
       <contributors>
@@ -153,8 +153,8 @@
       <guid>https://github.com/shanraisshan/claude-code-best-practice</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>75,850</stars>
-      <forks>7,334</forks>
+      <stars>75,879</stars>
+      <forks>7,335</forks>
       <addStars>3,798</addStars>
       <contributors>
         <contributor>
@@ -186,8 +186,8 @@
       <guid>https://github.com/NVIDIA/garak</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>13,193</stars>
-      <forks>1,941</forks>
+      <stars>13,223</stars>
+      <forks>1,944</forks>
       <addStars>2,487</addStars>
       <contributors>
         <contributor>
@@ -219,8 +219,8 @@
       <guid>https://github.com/HKUDS/Vibe-Trading</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>43,691</stars>
-      <forks>6,863</forks>
+      <stars>43,719</stars>
+      <forks>6,865</forks>
       <addStars>3,183</addStars>
       <contributors>
         <contributor>
@@ -246,47 +246,14 @@
       </contributors>
     </item>
     <item>
-      <title>sickn33/agentic-awesome-skills</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <description>3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
-      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>55,040</stars>
-      <forks>7,876</forks>
-      <addStars>3,231</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/184072420?s=40&amp;v=4</avatar>
-          <name>sickn33</name>
-          <url>https://github.com/sickn33</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/188885273?s=40&amp;v=4</avatar>
-          <name>sck000</name>
-          <url>https://github.com/sck000</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/84014263?s=40&amp;v=4</avatar>
-          <name>WHOISABHISHEKADHIKARI</name>
-          <url>https://github.com/WHOISABHISHEKADHIKARI</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>Ray-lea/Argus</title>
       <link>https://github.com/Ray-lea/Argus</link>
       <description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>37,146</stars>
-      <forks>1,208</forks>
+      <stars>37,274</stars>
+      <forks>1,210</forks>
       <addStars>11,887</addStars>
       <contributors>
         <contributor>
@@ -323,8 +290,8 @@
       <guid>https://github.com/immich-app/immich</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>124,040</stars>
-      <forks>8,088</forks>
+      <stars>124,088</stars>
+      <forks>8,090</forks>
       <addStars>2,210</addStars>
       <contributors>
         <contributor>
@@ -356,8 +323,8 @@
       <guid>https://github.com/anomalyco/rune</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>14,621</stars>
-      <forks>675</forks>
+      <stars>14,660</stars>
+      <forks>676</forks>
       <addStars>3,444</addStars>
       <contributors>
         <contributor>
@@ -389,8 +356,8 @@
       <guid>https://github.com/google-gemini/gemini-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>8,176</stars>
-      <forks>806</forks>
+      <stars>8,197</stars>
+      <forks>808</forks>
       <addStars>2,406</addStars>
       <contributors>
         <contributor>
@@ -422,8 +389,8 @@
       <guid>https://github.com/1jehuang/jcode</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>24,070</stars>
-      <forks>2,807</forks>
+      <stars>24,086</stars>
+      <forks>2,809</forks>
       <addStars>1,402</addStars>
       <contributors>
         <contributor>
@@ -455,8 +422,8 @@
       <guid>https://github.com/0x4m4/hexstrike-ai</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>16,827</stars>
-      <forks>3,410</forks>
+      <stars>16,854</stars>
+      <forks>3,412</forks>
       <addStars>2,115</addStars>
       <contributors>
         <contributor>
@@ -478,7 +445,7 @@
       <guid>https://github.com/Jakubantalik/transitions.dev</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>8,008</stars>
+      <stars>8,032</stars>
       <forks>374</forks>
       <addStars>1,036</addStars>
       <contributors>
