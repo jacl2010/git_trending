@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Sun, 27 Dec 2026 12:55:23 GMT",
+  "pubDate": "Sun, 27 Dec 2026 17:37:11 GMT",
   "items": [
     {
       "title": "google/GNM",
@@ -10,8 +10,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,366",
-      "forks": "957",
+      "stars": "10,465",
+      "forks": "970",
       "addStars": "7,764",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,083",
-      "forks": "926",
+      "stars": "6,148",
+      "forks": "934",
       "addStars": "3,738",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "14,051",
-      "forks": "882",
+      "stars": "14,218",
+      "forks": "896",
       "addStars": "8,807",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,357",
-      "forks": "2,781",
+      "stars": "20,721",
+      "forks": "2,810",
       "addStars": "2,691",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "12,928",
-      "forks": "1,355",
+      "stars": "12,945",
+      "forks": "1,356",
       "addStars": "2,021",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,539",
-      "forks": "1,244",
+      "stars": "13,716",
+      "forks": "1,267",
       "addStars": "6,164",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,788",
-      "forks": "1,080",
+      "stars": "14,840",
+      "forks": "1,082",
       "addStars": "3,827",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "55,329",
-      "forks": "7,930",
+      "stars": "55,393",
+      "forks": "7,939",
       "addStars": "3,392",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "44,140",
-      "forks": "6,927",
+      "stars": "44,227",
+      "forks": "6,938",
       "addStars": "3,586",
       "contributors": [
         {
@@ -313,8 +313,8 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,583",
-      "forks": "6,865",
+      "stars": "30,606",
+      "forks": "6,866",
       "addStars": "1,207",
       "contributors": [
         {
@@ -340,8 +340,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "102,563",
-      "forks": "14,896",
+      "stars": "102,615",
+      "forks": "14,904",
       "addStars": "2,782",
       "contributors": [
         {
@@ -377,8 +377,8 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,438",
-      "forks": "1,967",
+      "stars": "13,463",
+      "forks": "1,969",
       "addStars": "2,811",
       "contributors": [
         {
@@ -409,8 +409,8 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "124,394",
-      "forks": "8,114",
+      "stars": "124,438",
+      "forks": "8,118",
       "addStars": "2,331",
       "contributors": [
         {
@@ -441,8 +441,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "39,410",
-      "forks": "1,278",
+      "stars": "39,694",
+      "forks": "1,293",
       "addStars": "11,333",
       "contributors": [
         {
@@ -478,8 +478,8 @@
       "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "8,282",
-      "forks": "393",
+      "stars": "8,329",
+      "forks": "394",
       "addStars": "1,165",
       "contributors": [
         {
