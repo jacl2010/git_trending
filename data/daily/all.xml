@@ -3,7 +3,7 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/jacl2010/git_trending</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Sun, 27 Dec 2026 17:37:11 GMT</pubDate>
+    <pubDate>Sun, 27 Dec 2026 21:50:46 GMT</pubDate>
     <item>
       <title>Thysrael/Horizon</title>
       <link>https://github.com/Thysrael/Horizon</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Thysrael/Horizon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>20,721</stars>
-      <forks>2,810</forks>
+      <stars>20,917</stars>
+      <forks>2,825</forks>
       <addStars>1,578</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/0x0funky/agent-sprite-forge</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>8,767</stars>
-      <forks>816</forks>
+      <stars>8,873</stars>
+      <forks>817</forks>
       <addStars>770</addStars>
       <contributors>
         <contributor>
@@ -67,8 +67,8 @@
       <guid>https://github.com/Panniantong/Agent-Reach</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>126,302</stars>
-      <forks>11,441</forks>
+      <stars>126,528</stars>
+      <forks>11,459</forks>
       <addStars>1,925</addStars>
       <contributors>
         <contributor>
@@ -105,8 +105,8 @@
       <guid>https://github.com/sergebulaev/linkedin-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>7,833</stars>
-      <forks>1,141</forks>
+      <stars>7,954</stars>
+      <forks>1,149</forks>
       <addStars>679</addStars>
       <contributors>
         <contributor>
@@ -133,8 +133,8 @@
       <guid>https://github.com/google/or-tools</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>15,828</stars>
-      <forks>2,730</forks>
+      <stars>15,897</stars>
+      <forks>2,743</forks>
       <addStars>645</addStars>
       <contributors>
         <contributor>
@@ -171,8 +171,8 @@
       <guid>https://github.com/opendatalab/MinerU</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>86,979</stars>
-      <forks>7,096</forks>
+      <stars>87,080</stars>
+      <forks>7,101</forks>
       <addStars>962</addStars>
       <contributors>
         <contributor>
@@ -204,8 +204,8 @@
       <guid>https://github.com/google-gemini/demolab</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>11,166</stars>
-      <forks>688</forks>
+      <stars>11,244</stars>
+      <forks>692</forks>
       <addStars>505</addStars>
       <contributors>
         <contributor>
@@ -237,8 +237,8 @@
       <guid>https://github.com/openai/whisper</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>116,111</stars>
-      <forks>14,103</forks>
+      <stars>116,232</stars>
+      <forks>14,110</forks>
       <addStars>249</addStars>
       <contributors>
         <contributor>
@@ -275,8 +275,8 @@
       <guid>https://github.com/yushui2022/Moltskin-Browser</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>1,002</stars>
-      <forks>216</forks>
+      <stars>1,094</stars>
+      <forks>222</forks>
       <addStars>227</addStars>
       <contributors>
         <contributor>
@@ -313,8 +313,8 @@
       <guid>https://github.com/HeyPuter/everything</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>13,827</stars>
-      <forks>1,441</forks>
+      <stars>14,219</stars>
+      <forks>1,463</forks>
       <addStars>1,465</addStars>
       <contributors>
         <contributor>
@@ -340,14 +340,52 @@
       </contributors>
     </item>
     <item>
+      <title>agegr/pi-web</title>
+      <link>https://github.com/agegr/pi-web</link>
+      <description>Web UI for the pi coding agent</description>
+      <guid>https://github.com/agegr/pi-web</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>9,493</stars>
+      <forks>1,444</forks>
+      <addStars>196</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12794925?s=40&amp;v=4</avatar>
+          <name>agegr</name>
+          <url>https://github.com/agegr</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/190373053?s=40&amp;v=4</avatar>
+          <name>shani-singh1</name>
+          <url>https://github.com/shani-singh1</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/143140385?s=40&amp;v=4</avatar>
+          <name>Zhangs-11</name>
+          <url>https://github.com/Zhangs-11</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
+          <name>cursoragent</name>
+          <url>https://github.com/cursoragent</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>lusor-ai/lusor</title>
       <link>https://github.com/lusor-ai/lusor</link>
       <description>Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</description>
       <guid>https://github.com/lusor-ai/lusor</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>1,534</stars>
-      <forks>235</forks>
+      <stars>1,647</stars>
+      <forks>241</forks>
       <addStars>46</addStars>
       <contributors>
         <contributor>
@@ -379,8 +417,8 @@
       <guid>https://github.com/NVIDIA/warp</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>7,939</stars>
-      <forks>825</forks>
+      <stars>8,028</stars>
+      <forks>831</forks>
       <addStars>208</addStars>
       <contributors>
         <contributor>
