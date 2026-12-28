@@ -3,7 +3,7 @@
     <title>GitHub All Languages Weekly Trending</title>
     <link>https://github.com/jacl2010/git_trending</link>
     <description>Weekly Trending of All Languages in GitHub</description>
-    <pubDate>Mon, 28 Dec 2026 16:00:08 GMT</pubDate>
+    <pubDate>Mon, 28 Dec 2026 21:47:42 GMT</pubDate>
     <item>
       <title>Thysrael/Horizon</title>
       <link>https://github.com/Thysrael/Horizon</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Thysrael/Horizon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>22,321</stars>
-      <forks>2,946</forks>
+      <stars>22,537</stars>
+      <forks>2,955</forks>
       <addStars>4,365</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/google/GNM</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,949</stars>
-      <forks>1,017</forks>
+      <stars>11,006</stars>
+      <forks>1,019</forks>
       <addStars>6,797</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>14,476</stars>
-      <forks>1,353</forks>
+      <stars>14,632</stars>
+      <forks>1,372</forks>
       <addStars>7,331</addStars>
       <contributors>
         <contributor>
@@ -120,8 +120,8 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>15,025</stars>
-      <forks>948</forks>
+      <stars>15,139</stars>
+      <forks>955</forks>
       <addStars>8,024</addStars>
       <contributors>
         <contributor>
@@ -153,8 +153,8 @@
       <guid>https://github.com/deepseek-ai/3FS</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,030</stars>
-      <forks>1,366</forks>
+      <stars>13,044</stars>
+      <forks>1,367</forks>
       <addStars>2,004</addStars>
       <contributors>
         <contributor>
@@ -191,8 +191,8 @@
       <guid>https://github.com/openhackai/OpenHack</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>6,409</stars>
-      <forks>958</forks>
+      <stars>6,455</stars>
+      <forks>965</forks>
       <addStars>3,707</addStars>
       <contributors>
         <contributor>
@@ -224,8 +224,8 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,087</stars>
-      <forks>1,105</forks>
+      <stars>15,135</stars>
+      <forks>1,106</forks>
       <addStars>3,474</addStars>
       <contributors>
         <contributor>
@@ -257,8 +257,8 @@
       <guid>https://github.com/HKUDS/Vibe-Trading</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>44,519</stars>
-      <forks>6,972</forks>
+      <stars>44,587</stars>
+      <forks>6,979</forks>
       <addStars>3,217</addStars>
       <contributors>
         <contributor>
@@ -290,8 +290,8 @@
       <guid>https://github.com/hacksider/Deep-Live-Cam</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>102,858</stars>
-      <forks>14,935</forks>
+      <stars>102,913</stars>
+      <forks>14,934</forks>
       <addStars>2,940</addStars>
       <contributors>
         <contributor>
@@ -328,7 +328,7 @@
       <guid>https://github.com/mlflow/mlflow</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>30,723</stars>
+      <stars>30,751</stars>
       <forks>6,874</forks>
       <addStars>1,320</addStars>
       <contributors>
@@ -356,8 +356,8 @@
       <guid>https://github.com/0x0funky/agent-sprite-forge</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,286</stars>
-      <forks>903</forks>
+      <stars>10,597</stars>
+      <forks>918</forks>
       <addStars>1,780</addStars>
       <contributors>
         <contributor>
@@ -379,8 +379,8 @@
       <guid>https://github.com/Jakubantalik/transitions.dev</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>8,499</stars>
-      <forks>398</forks>
+      <stars>8,557</stars>
+      <forks>399</forks>
       <addStars>1,326</addStars>
       <contributors>
         <contributor>
@@ -407,8 +407,8 @@
       <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>174,487</stars>
-      <forks>18,083</forks>
+      <stars>174,699</stars>
+      <forks>18,097</forks>
       <addStars>7,935</addStars>
       <contributors>
         <contributor>
@@ -439,47 +439,14 @@
       </contributors>
     </item>
     <item>
-      <title>sickn33/agentic-awesome-skills</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <description>4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
-      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>55,676</stars>
-      <forks>7,972</forks>
-      <addStars>2,930</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/184072420?s=40&amp;v=4</avatar>
-          <name>sickn33</name>
-          <url>https://github.com/sickn33</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/188885273?s=40&amp;v=4</avatar>
-          <name>sck000</name>
-          <url>https://github.com/sck000</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/84014263?s=40&amp;v=4</avatar>
-          <name>WHOISABHISHEKADHIKARI</name>
-          <url>https://github.com/WHOISABHISHEKADHIKARI</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>NVIDIA/garak</title>
       <link>https://github.com/NVIDIA/garak</link>
       <description>the LLM vulnerability scanner</description>
       <guid>https://github.com/NVIDIA/garak</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>13,591</stars>
-      <forks>1,979</forks>
+      <stars>13,622</stars>
+      <forks>1,983</forks>
       <addStars>2,921</addStars>
       <contributors>
         <contributor>
@@ -511,8 +478,8 @@
       <guid>https://github.com/Gamer92000/echo-dot-assist</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>4,314</stars>
-      <forks>391</forks>
+      <stars>4,358</stars>
+      <forks>392</forks>
       <addStars>1,523</addStars>
       <contributors>
         <contributor>
@@ -549,8 +516,8 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>41,365</stars>
-      <forks>1,338</forks>
+      <stars>41,683</stars>
+      <forks>1,348</forks>
       <addStars>11,111</addStars>
       <contributors>
         <contributor>
