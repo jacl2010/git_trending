@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Sun, 27 Dec 2026 21:50:46 GMT",
+  "pubDate": "Mon, 28 Dec 2026 05:10:25 GMT",
   "items": [
     {
       "title": "google/GNM",
@@ -10,9 +10,9 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,544",
-      "forks": "974",
-      "addStars": "7,764",
+      "stars": "10,722",
+      "forks": "987",
+      "addStars": "6,797",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1136795?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,193",
-      "forks": "934",
-      "addStars": "3,738",
+      "stars": "6,295",
+      "forks": "947",
+      "addStars": "3,707",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5569219?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "14,322",
-      "forks": "901",
-      "addStars": "8,807",
+      "stars": "14,588",
+      "forks": "923",
+      "addStars": "8,024",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -108,12 +108,12 @@
     {
       "title": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,917",
-      "forks": "2,825",
-      "addStars": "2,691",
+      "stars": "21,488",
+      "forks": "2,868",
+      "addStars": "4,365",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/72613958?s=40&v=4",
@@ -143,9 +143,9 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "12,955",
-      "forks": "1,357",
-      "addStars": "2,021",
+      "stars": "12,988",
+      "forks": "1,361",
+      "addStars": "2,004",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7477599?s=40&v=4",
@@ -180,9 +180,9 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,831",
-      "forks": "1,274",
-      "addStars": "6,164",
+      "stars": "14,092",
+      "forks": "1,310",
+      "addStars": "7,331",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,873",
-      "forks": "1,085",
-      "addStars": "3,827",
+      "stars": "14,977",
+      "forks": "1,097",
+      "addStars": "3,474",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
@@ -244,14 +244,46 @@
       ]
     },
     {
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "55,518",
+      "forks": "7,951",
+      "addStars": "2,930",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
+          "name": "sickn33",
+          "url": "https://github.com/sickn33"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/188885273?s=40&v=4",
+          "name": "sck000",
+          "url": "https://github.com/sck000"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84014263?s=40&v=4",
+          "name": "WHOISABHISHEKADHIKARI",
+          "url": "https://github.com/WHOISABHISHEKADHIKARI"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "44,275",
-      "forks": "6,942",
-      "addStars": "3,586",
+      "stars": "44,362",
+      "forks": "6,953",
+      "addStars": "3,217",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
@@ -281,9 +313,9 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,621",
-      "forks": "6,867",
-      "addStars": "1,207",
+      "stars": "30,659",
+      "forks": "6,870",
+      "addStars": "1,320",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/17039389?s=40&v=4",
@@ -308,9 +340,9 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "102,636",
-      "forks": "14,905",
-      "addStars": "2,782",
+      "stars": "102,712",
+      "forks": "14,920",
+      "addStars": "2,940",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1267200?s=40&v=4",
@@ -345,9 +377,9 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,478",
-      "forks": "1,969",
-      "addStars": "2,811",
+      "stars": "13,523",
+      "forks": "1,973",
+      "addStars": "2,921",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/121934?s=40&v=4",
@@ -377,9 +409,9 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "124,471",
+      "stars": "124,532",
       "forks": "8,120",
-      "addStars": "2,331",
+      "addStars": "1,863",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/27055614?s=40&v=4",
@@ -409,9 +441,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "39,848",
-      "forks": "1,294",
-      "addStars": "11,333",
+      "stars": "40,330",
+      "forks": "1,307",
+      "addStars": "11,111",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
@@ -446,9 +478,9 @@
       "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "8,356",
-      "forks": "394",
-      "addStars": "1,165",
+      "stars": "8,407",
+      "forks": "395",
+      "addStars": "1,326",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/14873517?s=40&v=4",
