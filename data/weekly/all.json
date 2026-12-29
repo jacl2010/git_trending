@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Tue, 29 Dec 2026 19:21:35 GMT",
+  "pubDate": "Tue, 29 Dec 2026 23:00:36 GMT",
   "items": [
     {
       "title": "Thysrael/Horizon",
@@ -10,8 +10,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,609",
-      "forks": "3,057",
+      "stars": "23,706",
+      "forks": "3,067",
       "addStars": "6,163",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,431",
-      "forks": "1,303",
+      "stars": "14,493",
+      "forks": "1,305",
       "addStars": "7,304",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,294",
-      "forks": "1,436",
+      "stars": "15,371",
+      "forks": "1,440",
       "addStars": "7,825",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,740",
-      "forks": "1,057",
+      "stars": "12,911",
+      "forks": "1,068",
       "addStars": "3,153",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "103,206",
-      "forks": "14,964",
+      "stars": "103,231",
+      "forks": "14,965",
       "addStars": "2,978",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,700",
-      "forks": "1,007",
+      "stars": "15,752",
+      "forks": "1,010",
       "addStars": "6,968",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,357",
-      "forks": "1,048",
+      "stars": "11,377",
+      "forks": "1,049",
       "addStars": "5,340",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "175,669",
-      "forks": "18,179",
+      "stars": "175,750",
+      "forks": "18,182",
       "addStars": "8,272",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,846",
-      "forks": "6,870",
+      "stars": "30,854",
+      "forks": "6,871",
       "addStars": "1,426",
       "contributors": [
         {
@@ -313,8 +313,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,320",
-      "forks": "1,112",
+      "stars": "15,337",
+      "forks": "1,115",
       "addStars": "2,923",
       "contributors": [
         {
@@ -345,8 +345,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "130,038",
-      "forks": "11,679",
+      "stars": "130,180",
+      "forks": "11,688",
       "addStars": "5,726",
       "contributors": [
         {
@@ -382,8 +382,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,518",
-      "forks": "405",
+      "stars": "4,546",
+      "forks": "409",
       "addStars": "1,556",
       "contributors": [
         {
@@ -419,8 +419,8 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,366",
-      "forks": "1,210",
+      "stars": "9,396",
+      "forks": "1,212",
       "addStars": "1,953",
       "contributors": [
         {
@@ -446,7 +446,7 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "44,820",
+      "stars": "44,849",
       "forks": "6,998",
       "addStars": "3,228",
       "contributors": [
@@ -478,8 +478,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "29,991",
-      "forks": "5,287",
+      "stars": "30,291",
+      "forks": "5,328",
       "addStars": "5,795",
       "contributors": [
         {
@@ -510,8 +510,8 @@
       "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,730",
-      "forks": "780",
+      "stars": "8,741",
+      "forks": "781",
       "addStars": "1,054",
       "contributors": [
         {
@@ -547,7 +547,7 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "16,860",
+      "stars": "16,886",
       "forks": "2,812",
       "addStars": "1,609",
       "contributors": [
@@ -584,8 +584,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "88,994",
-      "forks": "7,191",
+      "stars": "89,027",
+      "forks": "7,192",
       "addStars": "2,587",
       "contributors": [
         {
