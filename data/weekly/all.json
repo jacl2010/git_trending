@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Tue, 29 Dec 2026 01:26:59 GMT",
+  "pubDate": "Tue, 29 Dec 2026 06:16:49 GMT",
   "items": [
     {
       "title": "Thysrael/Horizon",
@@ -10,8 +10,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "22,681",
-      "forks": "2,965",
+      "stars": "22,968",
+      "forks": "2,989",
       "addStars": "6,163",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,049",
-      "forks": "1,021",
+      "stars": "11,159",
+      "forks": "1,028",
       "addStars": "5,340",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,714",
-      "forks": "1,380",
+      "stars": "14,871",
+      "forks": "1,399",
       "addStars": "7,825",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,213",
-      "forks": "959",
+      "stars": "15,354",
+      "forks": "969",
       "addStars": "6,968",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,050",
-      "forks": "1,367",
+      "stars": "13,063",
+      "forks": "1,368",
       "addStars": "1,672",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,485",
-      "forks": "968",
+      "stars": "6,525",
+      "forks": "978",
       "addStars": "2,828",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,166",
-      "forks": "1,106",
+      "stars": "15,212",
+      "forks": "1,108",
       "addStars": "2,923",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "44,625",
-      "forks": "6,981",
+      "stars": "44,683",
+      "forks": "6,983",
       "addStars": "3,228",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "102,972",
-      "forks": "14,937",
+      "stars": "103,035",
+      "forks": "14,942",
       "addStars": "2,978",
       "contributors": [
         {
@@ -328,8 +328,8 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,764",
-      "forks": "6,875",
+      "stars": "30,800",
+      "forks": "6,877",
       "addStars": "1,426",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,822",
-      "forks": "929",
+      "stars": "11,396",
+      "forks": "953",
       "addStars": "3,153",
       "contributors": [
         {
@@ -377,8 +377,8 @@
       "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "8,580",
-      "forks": "399",
+      "stars": "8,609",
+      "forks": "400",
       "addStars": "1,405",
       "contributors": [
         {
@@ -404,8 +404,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "174,834",
-      "forks": "18,109",
+      "stars": "175,058",
+      "forks": "18,126",
       "addStars": "8,272",
       "contributors": [
         {
@@ -441,8 +441,8 @@
       "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "55,753",
-      "forks": "7,979",
+      "stars": "55,813",
+      "forks": "7,984",
       "addStars": "2,473",
       "contributors": [
         {
@@ -473,8 +473,8 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,645",
-      "forks": "1,986",
+      "stars": "13,674",
+      "forks": "1,989",
       "addStars": "2,314",
       "contributors": [
         {
@@ -505,8 +505,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,395",
-      "forks": "395",
+      "stars": "4,422",
+      "forks": "396",
       "addStars": "1,556",
       "contributors": [
         {
@@ -542,8 +542,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "41,887",
-      "forks": "1,353",
+      "stars": "42,342",
+      "forks": "1,361",
       "addStars": "10,904",
       "contributors": [
         {
