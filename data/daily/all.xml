@@ -3,7 +3,7 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/jacl2010/git_trending</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Wed, 30 Dec 2026 18:51:19 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 23:13:58 GMT</pubDate>
     <item>
       <title>cursor/plugins</title>
       <link>https://github.com/cursor/plugins</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/cursor/plugins</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>32,356</stars>
-      <forks>3,419</forks>
+      <stars>32,559</stars>
+      <forks>3,439</forks>
       <addStars>2,631</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/0x0funky/agent-sprite-forge</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>14,607</stars>
-      <forks>1,176</forks>
+      <stars>14,720</stars>
+      <forks>1,186</forks>
       <addStars>2,252</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/mattpocock/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>362,142</stars>
-      <forks>30,624</forks>
+      <stars>362,324</stars>
+      <forks>30,635</forks>
       <addStars>1,703</addStars>
       <contributors>
         <contributor>
@@ -115,8 +115,8 @@
       <guid>https://github.com/OpenBMB/VoxCPM</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>46,559</stars>
-      <forks>5,273</forks>
+      <stars>46,658</stars>
+      <forks>5,282</forks>
       <addStars>487</addStars>
       <contributors>
         <contributor>
@@ -153,8 +153,8 @@
       <guid>https://github.com/pbakaus/impeccable</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>133,813</stars>
-      <forks>8,189</forks>
+      <stars>133,958</stars>
+      <forks>8,201</forks>
       <addStars>1,077</addStars>
       <contributors>
         <contributor>
@@ -186,8 +186,8 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>31,773</stars>
-      <forks>5,582</forks>
+      <stars>32,009</stars>
+      <forks>5,631</forks>
       <addStars>2,028</addStars>
       <contributors>
         <contributor>
@@ -219,8 +219,8 @@
       <guid>https://github.com/infiniflow/ragflow</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>97,130</stars>
-      <forks>11,909</forks>
+      <stars>97,183</stars>
+      <forks>11,915</forks>
       <addStars>626</addStars>
       <contributors>
         <contributor>
@@ -257,8 +257,8 @@
       <guid>https://github.com/thisnick/agent-wechat</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>5,762</stars>
-      <forks>2,324</forks>
+      <stars>5,769</stars>
+      <forks>2,331</forks>
       <addStars>978</addStars>
       <contributors>
         <contributor>
@@ -290,8 +290,8 @@
       <guid>https://github.com/coreyhaines31/marketingskills</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>69,798</stars>
-      <forks>10,472</forks>
+      <stars>69,892</stars>
+      <forks>10,481</forks>
       <addStars>409</addStars>
       <contributors>
         <contributor>
@@ -328,8 +328,8 @@
       <guid>https://github.com/opendatalab/MinerU</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>89,532</stars>
-      <forks>7,215</forks>
+      <stars>89,664</stars>
+      <forks>7,225</forks>
       <addStars>487</addStars>
       <contributors>
         <contributor>
@@ -361,8 +361,8 @@
       <guid>https://github.com/firecrawl/firecrawl</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>226,167</stars>
-      <forks>11,791</forks>
+      <stars>226,340</stars>
+      <forks>11,802</forks>
       <addStars>504</addStars>
       <contributors>
         <contributor>
@@ -394,9 +394,9 @@
       <guid>https://github.com/obra/superpowers</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>346,002</stars>
-      <forks>30,655</forks>
-      <addStars>584</addStars>
+      <stars>346,081</stars>
+      <forks>30,663</forks>
+      <addStars>580</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/45416?s=40&amp;v=4</avatar>
@@ -428,12 +428,12 @@
     <item>
       <title>physicsdolphin/nv-uefi-unlocker</title>
       <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
-      <description>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</description>
+      <description>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</description>
       <guid>https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,605</stars>
-      <forks>439</forks>
+      <stars>5,776</stars>
+      <forks>448</forks>
       <addStars>1,217</addStars>
       <contributors>
         <contributor>
@@ -470,8 +470,8 @@
       <guid>https://github.com/yushui2022/Moltskin-Browser</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>2,709</stars>
-      <forks>420</forks>
+      <stars>2,789</stars>
+      <forks>425</forks>
       <addStars>600</addStars>
       <contributors>
         <contributor>
@@ -508,8 +508,8 @@
       <guid>https://github.com/NousResearch/hermes-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>278,069</stars>
-      <forks>63,922</forks>
+      <stars>278,183</stars>
+      <forks>63,947</forks>
       <addStars>779</addStars>
       <contributors>
         <contributor>
@@ -546,8 +546,8 @@
       <guid>https://github.com/togg53192-cmd/jailbreaks</guid>
       <language/>
       <languageColor/>
-      <stars>32,738</stars>
-      <forks>6,787</forks>
+      <stars>32,886</stars>
+      <forks>6,803</forks>
       <addStars>1,158</addStars>
       <contributors>
         <contributor>
