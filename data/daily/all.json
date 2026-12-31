@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/jacl2010/git_trending",
-  "pubDate": "Thu, 31 Dec 2026 19:13:23 GMT",
+  "pubDate": "Thu, 31 Dec 2026 23:05:54 GMT",
   "items": [
     {
       "title": "0x0funky/agent-sprite-forge",
@@ -10,8 +10,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,810",
-      "forks": "1,283",
+      "stars": "15,902",
+      "forks": "1,288",
       "addStars": "1,251",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "363,443",
-      "forks": "30,731",
+      "stars": "363,557",
+      "forks": "30,738",
       "addStars": "1,482",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "55,907",
-      "forks": "6,602",
+      "stars": "55,978",
+      "forks": "6,606",
       "addStars": "178",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "90,433",
-      "forks": "7,262",
+      "stars": "90,539",
+      "forks": "7,269",
       "addStars": "971",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "42,806",
-      "forks": "3,569",
+      "stars": "42,890",
+      "forks": "3,573",
       "addStars": "134",
       "contributors": [
         {
@@ -170,8 +170,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "227,197",
-      "forks": "11,845",
+      "stars": "227,317",
+      "forks": "11,851",
       "addStars": "1,192",
       "contributors": [
         {
@@ -202,8 +202,8 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,325",
-      "forks": "675",
+      "stars": "9,507",
+      "forks": "684",
       "addStars": "430",
       "contributors": [
         {
@@ -239,8 +239,8 @@
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "8,696",
-      "forks": "593",
+      "stars": "8,740",
+      "forks": "597",
       "addStars": "22",
       "contributors": [
         {
@@ -271,8 +271,8 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "88,180",
-      "forks": "12,638",
+      "stars": "88,244",
+      "forks": "12,642",
       "addStars": "403",
       "contributors": [
         {
@@ -308,8 +308,8 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,524",
-      "forks": "537",
+      "stars": "7,703",
+      "forks": "552",
       "addStars": "1,777",
       "contributors": [
         {
@@ -345,8 +345,8 @@
       "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,974",
-      "forks": "2,198",
+      "stars": "28,025",
+      "forks": "2,206",
       "addStars": "208",
       "contributors": [
         {
